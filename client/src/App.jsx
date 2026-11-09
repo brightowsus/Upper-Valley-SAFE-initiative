@@ -7,10 +7,8 @@ import NotFound from "./pages/NotFound";
 import OurTeam from "./pages/OurTeam";
 import EventPage from "./pages/EventPage";
 import RSVP from "./pages/RSVPPage";
-import OurTeam from "./pages/OurTeam";
 import Community from "./pages/Community";
 import Contact from "./pages/Contact";
-
 function App() {
   return (
     <BrowserRouter>
@@ -29,6 +27,8 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="*" element={<NotFound />} />
         <Route path="/our-team" element={<OurTeam />} />
+        <Route path="/community" element={<Community />} />
+        <Route path="/contact" element={<Contact />} />
       </Routes>
     </BrowserRouter>
   );
