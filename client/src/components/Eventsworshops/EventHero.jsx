@@ -5,7 +5,7 @@ function EventHero() {
         <section className="bg-white">
             <div className="w-full px-6 pb-14 pt-6 sm:px-10 lg:px-16 lg:pb-20">
                 <nav aria-label="Breadcrumb" className=" text-xs text-gray-500">
-                    <a href="/" className="text-[#09234A] underline underline-offset-2-hover:text-[#EE4024]">
+                    <a href="/contact" className="text-[#09234A] underline underline-offset-2-hover:text-[#EE4024]">
                     Home
                     </a>{" "}
                     / <span aria-current="page">

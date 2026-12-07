@@ -12,22 +12,26 @@ import Contact from "./pages/Contact";
 import Donate from "./pages/Donate";
 import DonateSuccess from "./pages/DonateSuccess";
 import DonateCancel from "./pages/DonateCancel";
+import PastEventPage from "./pages/PastEventPages";
+import TicketedPage from "./pages/TicketedPage";
 
 function App() {
   return (
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/contact" element={<Contact />} />
         <Route path="/about" element={<About />} />
         <Route path="/events" element={<EventsAndWorkshops/>}></Route>
         <Route path="/events/:slug" element={<EventPage />}></Route>
         <Route path="/events/:slug/rsvp" element={<RSVP />}></Route>
+        <Route path="/events/:slug/ticketed" element={<TicketedPage />}></Route>
         <Route path="/our-team" element={<OurTeam />} />
         <Route path="/community" element={<Community />} />
-        <Route path="/contact" element={<Contact />} />
         <Route path="/donate" element={<Donate />} />
         <Route path="/donate/success" element={<DonateSuccess />} />
         <Route path="/donate/cancel" element={<DonateCancel />} />
+        <Route path="/past-events/:slug" element={<PastEventPage />} />
         
         <Route path="*" element={<NotFound />} />
       </Routes>

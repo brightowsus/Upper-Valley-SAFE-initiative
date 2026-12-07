@@ -25,7 +25,7 @@ function Hero() {
  
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
             <a
-              href="#"
+              href="/events"
               className="rounded-lg bg-[#09234A] px-6 py-3.5 text-center font-semibold text-white shadow-sm transition hover:bg-[#0d3169] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#09234A]"
             >
               See the next free workshop
@@ -68,7 +68,7 @@ function Hero() {
               Madison Jr. High, Rexburg · Free
             </p>
             <a
-              href="#"
+              href="/events/keep-rexburg-kids-safe"
               className="mt-3 inline-flex items-center gap-2 text-sm font-bold text-[#09234A] underline underline-offset-4 transition hover:text-[#EE4024]"
             >
               RSVP

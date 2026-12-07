@@ -1,13 +1,16 @@
 // REMEMBER TO CHANGE QUOTES LATER
-
 const quotes = [
     {
-        quote: "[Quote from a parent who attended a workshop: What changed a home afterward]",
-        name: "[Name], [role], [School]",
+        quote: "I have learned that nothing is more important for a bright future than our " +
+        "children's safety. What we do at UVSI protects them physically and mentally, " +
+        "creating stronger, more resilient people, and I want to be part of that. No amount " +
+        "of time could be worth more.",
+        name: "Avery Anderson-Uys",
     },
     {
-        quote: "[Quote from a parent who attended a workshop: What changed a home afterward]",
-        name: "[Name], [role], [School]",
+        quote: "Perpetrators are relentless in finding ways to reach and exploit our children, and we " +
+        "must be just as relentless in protecting them.",
+        name: "Kristin A. Coleman, Cofounder ",
     },
 ];
 
@@ -16,13 +19,13 @@ function Testimonials() {
     <section className="bg-white">
       <div className="w-full px-6 py-16 sm:px-10 lg:px-16 lg:py-20">
         <h2 className="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
-          What families and educators say
+          What Families and Educators Say
         </h2>
         <p className="mt-3 text-gray-600">
           Has Upper Valley SAFE made a difference for your family, school or
           group?{" "}
           <a
-            href="#"
+            href="/contact"
             className="font-bold text-[#09234A] underline underline-offset-4 transition hover:text-[#EE4024]"
           >
             Share your story

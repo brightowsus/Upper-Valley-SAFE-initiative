@@ -2,7 +2,6 @@ import { useState } from "react";
 import { Helmet } from "react-helmet-async";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import requestImage from "../assets/images/request_image.webp";
 import ContactLocation from "../components/contact/ContactLocation";
 import ContactFAQ from "../components/contact/ContactFAQ";
 
@@ -73,7 +72,8 @@ const Contact = () => {
         <title>Contact Us | Upper Valley SAFE Initiative</title>
         <meta
           name="description"
-          content="Contact Upper Valley SAFE Initiative about child safety workshops, community partnerships, volunteering and prevention programs in Rexburg, Idaho."
+          content="Contact Upper Valley SAFE Initiative about child safety workshops, 
+          community partnerships, volunteering and prevention programs in Rexburg, Idaho."
         />
         <meta
           property="og:title"
@@ -81,7 +81,8 @@ const Contact = () => {
         />
         <meta
           property="og:description"
-          content="Questions, partnerships or a workshop for your school or community? Get in touch with Upper Valley SAFE Initiative."
+          content="Questions, partnerships or a workshop for your school or community? 
+          Get in touch with Upper Valley SAFE Initiative."
         />
       </Helmet>
 
@@ -107,12 +108,13 @@ const Contact = () => {
 
               <p className="mt-3 max-w-[850px] text-sm leading-6 text-[#203d63]">
                 Questions, partnerships, or a workshop for your school, church
-                or group? We'd love to hear from you. Reply within 24hours .
+                or group? We'd love to hear from you. Reply within 48 hours .
               </p>
             </div>
 
             {/* Emergency notice */}
-            <div className="mb-7 flex flex-col items-start justify-between gap-4 rounded-md border border-[#aeb7c1] p-4 sm:flex-row sm:items-center">
+            <div className="mb-7 flex flex-col items-start justify-between gap-4 rounded-md border 
+            border-[#aeb7c1] p-4 sm:flex-row sm:items-center">
               <div>
                 <h2 className="mb-1 text-sm font-bold text-[#111827]">
                   This form is not for emergencies or abuse reports.
@@ -128,7 +130,8 @@ const Contact = () => {
                 href="https://report.cybertip.org/"
                 target="_blank"
                 rel="noreferrer"
-                className="shrink-0 rounded bg-[#111827] px-4 py-2.5 text-[15px] font-semibold text-white transition hover:bg-[#294b78]"
+                className="shrink-0 rounded bg-[#111827] px-4 py-2.5 text-[15px] 
+                font-semibold text-white transition hover:bg-[#294b78]"
               >
                 Report to CyberTipline
               </a>
@@ -157,7 +160,8 @@ const Contact = () => {
                         value={formData.name}
                         onChange={handleChange}
                         required
-                        className="w-full rounded border border-[#cbd2d9] px-3 py-2 text-sm outline-none focus:border-[#17345f]"
+                        className="w-full rounded border border-[#cbd2d9] px-3 py-2 text-sm 
+                        outline-none focus:border-[#17345f]"
                       />
                     </div>
 
@@ -265,11 +269,6 @@ const Contact = () => {
                   <p className="leading-5">Rexburg, ID 83440</p>
                 </div>
 
-                <div className="mb-4">
-                  <h3 className="mb-1 font-bold text-[#111827]">Hours</h3>
-                  <p>[Add office or response hours, if applicable]</p>
-                </div>
-
                 <div>
                   <h3 className="mb-2 font-bold text-[#111827]">Follow us</h3>
 
@@ -337,51 +336,6 @@ const Contact = () => {
           </div>
         </section>
 
-        {/* PRESENTATION REQUEST */}
-        <section className="px-5 py-14 sm:px-8 sm:py-16">
-          <div className="mx-auto grid max-w-[1074px] grid-cols-1 items-center gap-8 md:grid-cols-[1.2fr_0.8fr] md:gap-12">
-            <div>
-              <h2 className="mb-3 text-3xl font-bold leading-tight text-[#111827]">
-                Request an internet safety presentation
-              </h2>
-
-              <p className="mb-3 text-sm leading-6 text-[#203d63]">
-                We bring free prevention education to schools, churches,
-                community groups and organizations.
-              </p>
-
-              <ul className="mb-4 list-disc space-y-1 pl-5 text-xs leading-5 text-[#203d63]">
-                <li>Family workshops for parents and caregivers</li>
-                <li>Safety Heroes for kids ages 7–11</li>
-                <li>Presentations for community and nonprofit groups</li>
-              </ul>
-
-              <p className="mb-4 text-xs leading-5 text-[#203d63]">
-                Choose "Request a workshop or presentation" in the form above.
-                Add how many people you expect and your preferred dates.
-              </p>
-
-              <a
-                href="#contact-form"
-                className="inline-flex rounded bg-[#17345f] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#294b78]"
-              >
-                Request a presentation
-              </a>
-            </div>
-
-            {/* Presentation image placeholder */}
-            <div className="relative flex h-[220px] w-full items-center justify-center overflow-hidden rounded-lg border border-[#d1d8e0] bg-[#e3e7eb] sm:h-[260px]">
-              <div className="h-[220px] w-full overflow-hidden rounded-lg border border-[#d1d8e0] bg-[#f1f3f5] sm:h-[260px]">
-                <img
-                  src={requestImage}
-                  alt="Upper Valley SAFE Initiative internet safety presentation"
-                  className="h-full w-full object-cover object-center"
-                  loading="lazy"
-                />
-              </div>
-            </div>
-          </div>
-        </section>
         {/* LOCATION SECTION */}
         <ContactLocation />
 

@@ -3,7 +3,7 @@
 const options = [
     {
         title: "Family Workshop",
-        meta: "Parents and Caregivers · [Length]",
+        meta: "Parents and Caregivers",
         text: "Digital safety, AI, healthy screen use and exploitation warning signs."
     },
     {
@@ -13,7 +13,7 @@ const options = [
     },
     {
         title: "Community Presentation",
-        meta: "Community and NonProfit Groups · [Length]",
+        meta: "Community and NonProfit Groups",
         text: "An overview of current risks in our area and how to prevent them." 
     }
 ]
@@ -28,10 +28,12 @@ function RequestPres(){
                 </h2>
 
                 {/* Add how far to book*/}
-                <p mt-3 max-w-2xl text-gray-600>
-                    We bring free prevention education to schools, churches, 
-                    community groups and organizations
-                    !!!!!! ADD HOW FAR TO BOOK!!!!!
+                <p className="mt-3 max-w-2xl text-gray-600">
+                    One of the main ways UVSI can serve the community and help you protect 
+                    your children is by providing awareness and educational 
+                    presentations to your organization. We are happy to provide a free 
+                    presentation to your school, church, community group, or other organization. 
+                    Please just reach out to make a request!
                 </p>
 
                 <div className="mt-10 grid gap-6 md:grid-cols-3">
@@ -50,7 +52,7 @@ function RequestPres(){
                 
                 {/* REMEMBER TO ADD ACTUAL LINK*/}
                 <a
-                href="#"
+                href="/contact"
                 className="mt-8 inline-block rounded-lg bg-[#09234A] px-6 py-3 
                 font-semibold text-white transition hover:bg-[#0d3169]"
                 >

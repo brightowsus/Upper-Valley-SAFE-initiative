@@ -61,7 +61,7 @@ function FeaturedProgram() {
               See how Safety Heroes works
             </a>
             <a
-              href="#"
+              href="/contact"
               className="rounded-lg border-2 border-[#09234A] px-6 py-3.5 text-center font-semibold text-[#09234A] transition hover:bg-[#09234A]/5"
             >
               Bring it to your school

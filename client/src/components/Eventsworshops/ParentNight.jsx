@@ -1,4 +1,4 @@
-import { FaChalkboardTeacher } from "react-icons/fa";
+import parentNightStock from "../../assets/images/parent-night-stock.webp";
 
 
 const steps = [
@@ -62,7 +62,11 @@ function ParentNight() {
                     <div role = "img" aria-label="A facilitator speaking with parents"
                     className=" flex aspect-[16/10] w-full items-center justify-center rounded-2xl
                     bg-gradient-to-br from-[#09234A]/10 to-[#09234A/[0.03] ring-1 ring-gray-200">
-                        <FaChalkboardTeacher className="text-6xl text-[#09234A]" aria-hidden="true"/>
+                        <img
+                            src={parentNightStock}
+                            alt="Stock photo of a facilitator speaking with parents"
+                            className="block h-auto w-full"
+                        />
                     </div>
 
                     <h3 className="mt-8 font-bold text-gray-900">

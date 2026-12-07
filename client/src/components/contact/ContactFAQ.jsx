@@ -29,7 +29,7 @@ const faqs = [
 
 const ContactFAQ = () => {
   return (
-    <section className="w-full bg-white px-5 py-14 sm:px-8 lg:py-16">
+    <section className="w-full bg-[#f1f3f5] px-5 py-14 sm:px-8 lg:py-16">
       <div className="mx-auto grid max-w-[1074px] grid-cols-1 gap-10 md:grid-cols-[0.75fr_1.25fr] md:gap-16">
         <div>
 

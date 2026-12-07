@@ -13,7 +13,7 @@ const explore = [
   { label: "Safety Heroes", href: "#" },
   { label: "Workshops and events", href: "/events" },
   { label: "Volunteer and intern", href: "#" },
-  { label: "Donate", href: "#" },
+  { label: "Donate", href: "/donate" },
 ];
  
 const parentGuides = [
@@ -25,9 +25,9 @@ const parentGuides = [
 ];
  
 const socials = [
-  { label: "Instagram", href: "#", Icon: FaInstagram },
-  { label: "Facebook", href: "#", Icon: FaFacebookF },
-  { label: "LinkedIn", href: "#", Icon: FaLinkedinIn },
+  { label: "Instagram", href: "https://www.instagram.com/uppervalleysafeinitiative/", Icon: FaInstagram },
+  { label: "Facebook", href: "https://www.facebook.com/people/Upper-Valley-SAFE-Initiative/61574321056649/", Icon: FaFacebookF },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/upper-valley-safe-initiative/", Icon: FaLinkedinIn },
 ];
  
 const linkClass =
@@ -140,7 +140,9 @@ function Footer() {
             © {new Date().getFullYear()} Upper Valley SAFE Initiative · Nonprofit ·
             EIN 42-1825220
           </p>
- 
+
+
+{/* REMEMBER TO ADD ACTUAL LINKS OR REMOVE ALL TOGETHER
           <p className="flex items-center gap-3">
             <a href="#" className="transition hover:text-white">
               Privacy policy
@@ -150,6 +152,9 @@ function Footer() {
               Terms and conditions
             </a>
           </p>
+*/}
+
+
         </div>
       </div>
     </footer>

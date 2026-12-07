@@ -14,10 +14,10 @@ const links = [
     }
   ], 
 },
-  { label: "Programs", dropdown: true, href:"#" },
+  { label: "Safety Heroes Course", dropdown: true, href:"#" },
   { label: "Events & Workshops", dropdown: true, href: "/events" },
-  { label: "Resources", dropdown: true, href:"#"},
-  { label: "Get Involved", dropdown: true, href:"#" },
+//  { label: "Resources", dropdown: true, href:"#"},  // MAYBE ADD LATER
+//  { label: "Get Involved", dropdown: true, href:"#" }, // MAYBE ADD LATER
   { label: "Contact", dropdown: false, href:"/contact" },
 ];
 
@@ -128,11 +128,11 @@ function Navbar() {
               })}
             </ul>
  
-            <button className="whitespace-nowrap rounded-lg bg-[#09234A] px-6 py-2.5 text-[15px] font-semibold text-white shadow-sm 
+            <Link to="/donate" className="whitespace-nowrap rounded-lg bg-[#09234A] px-8.5 py-2.5 text-[15px] font-semibold text-white shadow-sm 
             transition hover:bg-[#0d3169] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 
             focus-visible:outline-[#09234A]">
               Donate
-            </button>
+            </Link>
           </div>
 
           {/* Mobile menu button */}
@@ -176,9 +176,10 @@ function Navbar() {
               ))}
 
               <li className="py-4">
-                <button className="w-full rounded-lg bg-[#09234A] py-3 font-semibold text-white transition hover:bg-[#0d3169]">
+                <Link to="/donate" onClick={() => setIsOpen(false)} className="block w-full rounded-lg bg-[#09234A] px-6 py-3 text-center 
+                font-semibold text-white transition hover:bg-[#0d3169]">
                   Donate
-                </button>
+                </Link>
               </li>
             </ul>
           </div>
