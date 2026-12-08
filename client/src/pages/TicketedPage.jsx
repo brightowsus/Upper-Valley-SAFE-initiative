@@ -9,7 +9,7 @@ import {
   formatDateLong,
   toDate,
 } from "../components/Eventsworshops/data/EventPageData";
-import Ticket from "../components/Eventsworshops/Ticket.jsx";
+import Ticket from "../components/ticketpage/ticket.jsx";
 
 // Google Apps Script web app for ticketed events (Tickets.gs), set in client/.env
 const TICKETED_URL = import.meta.env.VITE_TICKETED_URL;

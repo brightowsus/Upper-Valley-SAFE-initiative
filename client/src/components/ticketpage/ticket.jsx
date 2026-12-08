@@ -1,4 +1,4 @@
-import {toDate} from ".data.EventPageData.js";
+import {toDate} from "../Eventsworshops/data/EventPageData.js";
 
 
 // The bars are for decoration not real barcodes

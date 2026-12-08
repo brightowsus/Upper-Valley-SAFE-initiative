@@ -70,7 +70,7 @@ const topics = [
 
 function WhatWeTeach(){
     return(
-        <section className="bg-white">
+        <section className="bg-[#F2F3F5]">
             <div className="w-full px-6 py-16 sm:px-10 lg:px-16 lg:py-20">
                 <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
                     <div className="max-w-2xl">

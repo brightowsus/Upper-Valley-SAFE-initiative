@@ -1,7 +1,6 @@
 import Navbar from "../components/Navbar";
 import Hero from "../components/homepage/Hero";
 import Footer from "../components/Footer";
-import WhereToStart from "../components/homepage/WhereToStart";
 import WhatWeTeach from "../components/homepage/WhatWeTeach";
 import SaferFuture from "../components/homepage/SaferFuture";
 import FeaturedProgram from "../components/homepage/Featuredprogram";
@@ -31,7 +30,6 @@ function Home() {
 
       <main className="pt-20">
         <Hero />
-        <WhereToStart />
         <WhatWeTeach />
         <FeaturedProgram />
         <SaferFuture />

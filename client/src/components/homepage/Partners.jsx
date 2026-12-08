@@ -23,10 +23,10 @@ const partners = [
 
 function Partners() {
   return (
-    <section className="border-y border-gray-200 bg-[#F2F3F5]">
+    <section className="border-y border-gray-200 bg-white">
       <div className="w-full px-6 py-12 text-center sm:px-10 lg:px-16">
 
-        <h2 className="text-md font-bold text-gray-900">
+        <h2 className="text-lg font-bold text-gray-900">
           Working Alongside Schools, Law Enforcement, and Community Partners
         </h2>
 
@@ -53,7 +53,7 @@ function Partners() {
 
         <a
           href="/contact"
-          className="mt-6 inline-block text-sm font-bold text-[#09234A] underline underline-offset-4 transition hover:text-[#EE4024]"
+          className="mt-6 inline-block text-lg font-bold text-[#09234A] underline underline-offset-4 transition hover:text-[#EE4024]"
         >
           Become a community partner
         </a>
