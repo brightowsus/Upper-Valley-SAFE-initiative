@@ -9,7 +9,7 @@ import {
   formatDateLong,
   toDate,
 } from "../components/Eventsworshops/data/EventPageData";
-import Ticket from "../components/ticketpage/ticket.jsx";
+import Ticket from "../components/ticketpage/ticket";
 
 // Google Apps Script web app for ticketed events (Tickets.gs), set in client/.env
 const TICKETED_URL = import.meta.env.VITE_TICKETED_URL;
@@ -37,8 +37,7 @@ function TicketedPage() {
 }
 
 const labelClass = "block text-sm font-semibold text-gray-900";
-const inputClass =
-  "mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition focus:border-[#09234A] focus:outline-none focus:ring-2 focus:ring-[#09234A]/20";
+const inputClass = "mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition focus:border-[#09234A] focus:outline-none focus:ring-2 focus:ring-[#09234A]/20";
 
 // Turns the PDF the script sends back (base64 text) into a file download
 function downloadPdf(base64, filename) {

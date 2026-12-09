@@ -87,7 +87,7 @@ function Navbar() {
             <ul className="flex items-center gap-6 text-[15px] font-medium text-gray-800 2xl:gap-10">
               {links.map(({ label, dropdown, href, children }) => {
                 const hasMenu = Boolean(children);
-                return(
+                return (
                   <li key={label} className="group/item relative">
                     <a href={href} className="group relative inline-flex items-center gap-1.5 whitespace-nowrap
                     py-2 transition-colors hover:text-[#09234A] focus-visible:outline focus-visible:outline-2 
@@ -96,8 +96,8 @@ function Navbar() {
                     hover:after:w-full">
                       {label}
                       {(dropdown || hasMenu) && (
-                        <span aria-hidden="true" 
-                        className="inline-block text-[10px] leading-none text-gray-500 transition-transform duration-200
+                        <span aria-hidden="true"
+                          className="inline-block text-[10px] leading-none text-gray-500 transition-transform duration-200
                         group-hover/item:rotate-180 group-hover/item:text-[#09234A] group-focus-within/item:rotate-180">
                           ▼
                         </span>
@@ -118,7 +118,7 @@ function Navbar() {
                                 {child.label}
                               </a>
                             </li>
-                          ))}      
+                          ))}
                         </ul>
 
                       </div>
@@ -127,7 +127,7 @@ function Navbar() {
                 );
               })}
             </ul>
- 
+
             <Link to="/donate" className="whitespace-nowrap rounded-lg bg-[#09234A] px-8.5 py-2.5 text-[15px] font-semibold text-white shadow-sm 
             transition hover:bg-[#0d3169] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 
             focus-visible:outline-[#09234A]">
@@ -150,7 +150,7 @@ function Navbar() {
         {isOpen && (
           <div className="border-t border-gray-200 bg-white xl:hidden">
             <ul className="w-full divide-y divide-gray-100 px-6 py-2 font-medium text-gray-800 sm:px-10 lg:px-16">
-              {links.map(({ label, href, children}) => (
+              {links.map(({ label, href, children }) => (
                 <li key={label}>
                   <a
                     href={href}
