@@ -5,20 +5,21 @@ import { HiMenu, HiX } from "react-icons/hi";
 import UVSI_logo from "../assets/images/UVSI_logo.png";
 
 const links = [
-  { label: "About Us", dropdown: true, href:"/about", children: [
-    {
-      label: "Our Team", href: "/our-team"
-    },
-    {
-      label: "Our Community", href: "/community"
-    }
-  ], 
-},
-  { label: "Safety Heroes Course", dropdown: true, href:"#" },
+  {
+    label: "About Us", dropdown: true, href: "/about", children: [
+      {
+        label: "Our Team", href: "/our-team"
+      },
+      {
+        label: "Our Community", href: "/community"
+      }
+    ],
+  },
+  { label: "Safety Heroes Course", dropdown: false, href: "/safety-hero" },
   { label: "Events & Workshops", dropdown: true, href: "/events" },
-//  { label: "Resources", dropdown: true, href:"#"},  // MAYBE ADD LATER
-//  { label: "Get Involved", dropdown: true, href:"#" }, // MAYBE ADD LATER
-  { label: "Contact", dropdown: false, href:"/contact" },
+  //  { label: "Resources", dropdown: true, href:"#"},  // MAYBE ADD LATER
+  //  { label: "Get Involved", dropdown: true, href:"#" }, // MAYBE ADD LATER
+  { label: "Contact", dropdown: false, href: "/contact" },
 ];
 
 function Navbar() {
@@ -87,7 +88,7 @@ function Navbar() {
             <ul className="flex items-center gap-6 text-[15px] font-medium text-gray-800 2xl:gap-10">
               {links.map(({ label, dropdown, href, children }) => {
                 const hasMenu = Boolean(children);
-                return(
+                return (
                   <li key={label} className="group/item relative">
                     <a href={href} className="group relative inline-flex items-center gap-1.5 whitespace-nowrap
                     py-2 transition-colors hover:text-[#09234A] focus-visible:outline focus-visible:outline-2 
@@ -96,8 +97,8 @@ function Navbar() {
                     hover:after:w-full">
                       {label}
                       {(dropdown || hasMenu) && (
-                        <span aria-hidden="true" 
-                        className="inline-block text-[10px] leading-none text-gray-500 transition-transform duration-200
+                        <span aria-hidden="true"
+                          className="inline-block text-[10px] leading-none text-gray-500 transition-transform duration-200
                         group-hover/item:rotate-180 group-hover/item:text-[#09234A] group-focus-within/item:rotate-180">
                           ▼
                         </span>
@@ -118,7 +119,7 @@ function Navbar() {
                                 {child.label}
                               </a>
                             </li>
-                          ))}      
+                          ))}
                         </ul>
 
                       </div>
@@ -127,7 +128,7 @@ function Navbar() {
                 );
               })}
             </ul>
- 
+
             <Link to="/donate" className="whitespace-nowrap rounded-lg bg-[#09234A] px-8.5 py-2.5 text-[15px] font-semibold text-white shadow-sm 
             transition hover:bg-[#0d3169] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 
             focus-visible:outline-[#09234A]">
@@ -150,7 +151,7 @@ function Navbar() {
         {isOpen && (
           <div className="border-t border-gray-200 bg-white xl:hidden">
             <ul className="w-full divide-y divide-gray-100 px-6 py-2 font-medium text-gray-800 sm:px-10 lg:px-16">
-              {links.map(({ label, href, children}) => (
+              {links.map(({ label, href, children }) => (
                 <li key={label}>
                   <a
                     href={href}
