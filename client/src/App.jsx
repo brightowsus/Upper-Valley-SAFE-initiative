@@ -14,6 +14,7 @@ import DonateSuccess from "./pages/DonateSuccess";
 import DonateCancel from "./pages/DonateCancel";
 import PastEventPage from "./pages/PastEventPages";
 import TicketedPage from "./pages/TicketedPage";
+import SafetyHeroes from "./pages/SafetyHero";
 
 function App() {
   return (
@@ -32,6 +33,7 @@ function App() {
         <Route path="/donate/success" element={<DonateSuccess />} />
         <Route path="/donate/cancel" element={<DonateCancel />} />
         <Route path="/past-events/:slug" element={<PastEventPage />} />
+        <Route path="/safety-heroes" element={<SafetyHeroes />} />
         
         <Route path="*" element={<NotFound />} />
       </Routes>

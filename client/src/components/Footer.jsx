@@ -10,9 +10,9 @@ import {
  
 const explore = [
   { label: "About us", href: "/about" },
-  { label: "Safety Heroes", href: "#" },
+  { label: "Safety Heroes", href: "/safety-heroes" },
   { label: "Workshops and events", href: "/events" },
-  { label: "Volunteer and intern", href: "#" },
+  { label: "Volunteer and intern", href: "/contact" },
   { label: "Donate", href: "/donate" },
 ];
  

@@ -14,8 +14,8 @@ const links = [
     }
   ], 
 },
-  { label: "Safety Heroes Course", dropdown: true, href:"#" },
-  { label: "Events & Workshops", dropdown: true, href: "/events" },
+  { label: "Safety Heroes Course", dropdown: false, href:"/safety-heroes" },
+  { label: "Events & Workshops", dropdown: false, href: "/events" },
 //  { label: "Resources", dropdown: true, href:"#"},  // MAYBE ADD LATER
 //  { label: "Get Involved", dropdown: true, href:"#" }, // MAYBE ADD LATER
   { label: "Contact", dropdown: false, href:"/contact" },
