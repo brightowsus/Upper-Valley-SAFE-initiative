@@ -26,7 +26,7 @@ const quotes = [
   },
   {
     quote: "We take action when our children are in harms way at school and society.  Discussions about online safety should start" + 
-    " early and be frequent in our homes.  Children want and need the tools to d",
+    " early and be frequent in our homes. Children want and need the tools to defend themselves.",
     name: "Lynda Hawkes",
   },
   
@@ -41,13 +41,16 @@ export default function QuoteSlider() {
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrentIndex((prevIndex) => (prevIndex + 1) % quotes.length);
-    }, 7000); // Change quote every 7 seconds
+    }, 5000); // Change quote every 5 seconds
 
     return () => clearInterval(timer);
   }, []);
 
   return (
     <div className="slider-window">
+      <h2 className="text-34xl font-extrabold tracking-tight text-gray-900 sm:text-4xl pb-6 pl-7">
+        Quotes
+      </h2>
       <div
         className="slider-track"
         style={{

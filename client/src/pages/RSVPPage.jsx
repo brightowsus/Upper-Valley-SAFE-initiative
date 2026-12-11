@@ -4,7 +4,10 @@ import Footer from "../components/Footer.jsx";
 import { Helmet } from "react-helmet-async";
 import NotFound from "./NotFound.jsx";
 import { useParams } from "react-router-dom";
-import { getEventBySlug, formatDateLong } from "../components/Eventsworshops/data/EventPageData";
+import {
+  getEventBySlug,
+  formatDateLong,
+} from "../components/Eventsworshops/data/EventPageData";
 
 const RSVP_URL = import.meta.env.VITE_RSVP_URL;
 
@@ -16,7 +19,9 @@ function RSVPPage() {
     <div className="flex min-h-screen flex-col">
       <Helmet>
         <title>{event ? `RSVP for ${event.title}` : "Event not found"}</title>
-        {event && <meta name="description" content={`RSVP for ${event.title}.`} />}
+        {event && (
+          <meta name="description" content={`RSVP for ${event.title}.`} />
+        )}
       </Helmet>
 
       <Navbar />
@@ -82,7 +87,10 @@ function RSVPForm({ event }) {
         <div className="mx-auto max-w-2xl">
           {/* Breadcrumb labeling where user at */}
           <nav aria-label="Breadcrumb" className="text-xs text-gray-500">
-            <a href="/" className="text-[#09234A] underline underline-offset-2 hover:text-[#EE4024]">
+            <a
+              href="/"
+              className="text-[#09234A] underline underline-offset-2 hover:text-[#EE4024]"
+            >
               Home
             </a>{" "}
             /{" "}
@@ -199,7 +207,12 @@ function RSVPForm({ event }) {
               <div className="absolute -left-[9999px]" aria-hidden="true">
                 <label>
                   Leave this empty
-                  <input type="text" name="website" tabIndex={-1} autoComplete="off" />
+                  <input
+                    type="text"
+                    name="website"
+                    tabIndex={-1}
+                    autoComplete="off"
+                  />
                 </label>
               </div>
 

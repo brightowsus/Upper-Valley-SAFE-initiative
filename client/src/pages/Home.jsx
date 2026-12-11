@@ -30,11 +30,11 @@ function Home() {
 
       <main className="pt-20">
         <Hero />
+        <Testimonials />
         <WhatWeTeach />
         <FeaturedProgram />
         <SaferFuture />
         <UpcomingEvents />
-        <Testimonials />
         <Partners />
         <CrisisHelp />
 

@@ -1,5 +1,5 @@
 import heroImage from "../../assets/images/close-up-girl-with-parent-tablet.webp";
-import { FaArrowRight } from "react-icons/fa";
+//import { FaArrowRight } from "react-icons/fa";
  
 function Hero() {
   return (
@@ -30,12 +30,6 @@ function Hero() {
             >
               See the next free workshop
             </a>
-            <a
-              href="#"
-              className="rounded-lg border-2 border-[#09234A] px-6 py-3.5 text-center font-semibold text-[#09234A] transition hover:bg-[#09234A]/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#09234A]"
-            >
-              Read the parent guides
-            </a>
           </div>
  
           <p className="mt-6 text-sm text-gray-500">
@@ -54,7 +48,11 @@ function Hero() {
               className="relative aspect-[5/4] w-full rounded-3xl object-cover shadow-2xl ring-4 ring-white/10"
             />
           </div>
- 
+
+
+ {/*      THIS IS WHERE YOU CAN HAVE A CARD POP UP ON THE HERO IMAGE THAT SHOWS THE NEXT WORKSHOP.  
+          I COMMENTED IT OUT FOR NOW, BUT YOU CAN UNCOMMENT AND USE IT IF YOU WANT.  MAKE SURE TO IMPORT THE ARROW ICON ABOVE.
+          
           <div className="absolute -bottom-10 left-4 w-[17.5rem] rounded-xl bg-white p-5 shadow-2xl ring-1 ring-black/5 sm:w-80 lg:-left-8">
             <p className="text-xs font-semibold text-gray-500">
               Next community workshop
@@ -75,6 +73,8 @@ function Hero() {
               <FaArrowRight className="text-xs" aria-hidden="true" />
             </a>
           </div>
+*/}
+
         </div>
       </div>
     </section>

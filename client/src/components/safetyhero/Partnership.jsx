@@ -1,10 +1,5 @@
-import { FaBalanceScale, FaShieldAlt, FaUsers } from "react-icons/fa";
 
-const partners = [
-  { title: "Law enforcement", Icon: FaBalanceScale },
-  { title: "Internet Crimes Against Children (ICAC) Task Force", Icon: FaShieldAlt },
-  { title: "Professionals from multiple disciplines", Icon: FaUsers },
-];
+
 
 function Partnership() {
   return (
@@ -13,7 +8,7 @@ function Partnership() {
         <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
           <div>
             <h2 className="text-3xl font-extrabold leading-tight tracking-tight text-gray-900 sm:text-4xl">
-              Built with the people who work to keep kids safe
+              Built With The People Who Work to Keep Kids Safe
             </h2>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-gray-600">
               The Upper Valley SAFE Initiative works in partnership with law
@@ -25,23 +20,16 @@ function Partnership() {
             </p>
           </div>
 
+{/* Quote */}
           <ul className="space-y-4">
-            {partners.map(({ title, Icon }) => (
-              <li
-                key={title}
-                className="flex items-center gap-4 rounded-xl border-2 border-gray-200 bg-white p-5"
-              >
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#09234A]/10 text-xl text-[#09234A]">
-                  <Icon aria-hidden="true" />
-                </span>
-                <span className="font-bold leading-snug text-gray-900">{title}</span>
-              </li>
-            ))}
+            <h2 className="text-4xl font-extrabold leading-tight tracking-tight sm:text-3xl">
+              "What we do at UVSI protects kids physically and mentally, creating stronger, more resilient people, and I want to be part of that. No amount of time could be worth more."
+            </h2>
           </ul>
         </div>
 
         <p className="mt-12 border-l-4 border-[#EE4024] pl-6 text-2xl font-extrabold tracking-tight text-[#09234A] sm:text-3xl">
-          The goal is always prevention.
+          The Goal Is Always Prevention.
         </p>
       </div>
     </section>

@@ -26,7 +26,7 @@ function Partners() {
     <section className="border-y border-gray-200 bg-white">
       <div className="w-full px-6 py-12 text-center sm:px-10 lg:px-16">
 
-        <h2 className="text-lg font-bold text-gray-900">
+        <h2 className="text-xl font-bold text-gray-900">
           Working Alongside Schools, Law Enforcement, and Community Partners
         </h2>
 

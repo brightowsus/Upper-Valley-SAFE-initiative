@@ -1,14 +1,18 @@
 import { FaUserShield } from "react-icons/fa";
+import herophoto from "../../assets/images/abouthero_image.avif";
+
 
 // To use a photo: import it and set it here, e.g.
 // import heroPhoto from "../../assets/images/safety-heroes-lesson.webp";
 // const HERO_IMAGE = heroPhoto;
-const HERO_IMAGE = null;
+const HERO_IMAGE = herophoto;
+
+//Add photo abouthero_image
 
 function SafetyHeroesHero() {
   return (
     <section className="bg-[#09234A] text-white">
-      <div className="w-full px-6 pb-16 pt-6 sm:px-10 lg:px-16 lg:pb-24">
+      <div className="w-full px-3 pb-16 pt-3 sm:px-5 lg:px-16 lg:pb-20">
         <nav aria-label="Breadcrumb" className="text-xs text-white/70">
           <a href="/" className="text-white underline underline-offset-2 hover:text-[#EE4024]">
             Home
@@ -35,16 +39,10 @@ function SafetyHeroesHero() {
 
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <a
-                href="#register"
+                href="/contact"
                 className="rounded-lg bg-[#EE4024] px-6 py-3.5 text-center font-semibold text-white shadow-sm transition hover:bg-[#d9361d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
                 Bring Safety Heroes to your school
-              </a>
-              <a
-                href="#parents"
-                className="rounded-lg border-2 border-white px-6 py-3.5 text-center font-semibold text-white transition hover:bg-white hover:text-[#09234A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-              >
-                Information for parents
               </a>
             </div>
           </div>
@@ -54,7 +52,7 @@ function SafetyHeroesHero() {
               <img
                 src={HERO_IMAGE}
                 alt="Students taking part in a Safety Heroes lesson"
-                className="aspect-[5/4] w-full rounded-3xl object-cover object-top"
+                className="aspect-[4/3] w-full rounded-3xl object-cover object-top"
               />
             </div>
           ) : (

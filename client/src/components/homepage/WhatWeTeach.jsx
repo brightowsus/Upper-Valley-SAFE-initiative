@@ -1,5 +1,5 @@
 import digitalSafety from "../../assets/images/digital-safety.webp"
-import exploitationPrevention from "../../assets/images/masked-man-computer.webp"
+import safetylogo from "../../assets/images/safetyhero-logo.webp"
 
 
 // If you want to add more topics do the same format in the const topics
@@ -20,14 +20,14 @@ const topics = [
             "stay safe in both digital and physical worlds. Through fun, interactive, age-appropriate lessons, children learn to " +
             "recognize unsafe situations, establish healthy boundaries, trust their instincts, and seek help from trusted adults. This " +
             "free program helps children become heroes of their own safety.",
-        images: exploitationPrevention
+        images: safetylogo
 
     },
 ]
 
 function WhatWeTeach() {
     return (
-        <section className="bg-[#F2F3F5]">
+        <section className="bg-white">
             <div className="w-full px-6 py-16 sm:px-10 lg:px-16 lg:py-20">
                 <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
                     <div className="max-w-2xl">
@@ -41,27 +41,38 @@ function WhatWeTeach() {
                     </div>
 
                 </div>
-
-                <div className="mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-2">
-                    {topics.map(({ title, text, images }) =>
-                    (
-                        <article key={title}
-                            className="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white transition hover:-translate-y-1
-                        hover:shadow-lg">
-
-                            <h3 className="text-[35px] font-bold leading-snug text-gray-900 text-center p-6">
-                                {title}
-                            </h3>
-
-                            {/* Can put other photos later when we have them.*/}
-                            <img src={images} alt={`Image for ${title}`} className="aspect-[3/2] w-full object-cover" />
-
-                            <div className="flex flex-1 flex-col p-3">
-                                <p className="text-[18px] leading-8 text-gray-600 pt-2">
-                                    {text}
-                                </p>
+                <div className="mt-12 grid gap-8 md:grid-cols-2">
+                    {topics.map(({ title, text, images }) => (
+                        <article
+                            key={title}
+                            className="group flex flex-col overflow-hidden rounded-2xl bg-white
+                            shadow-md transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
+                        >
+                            {/* Image */}
+                            <div className="flex h-80 items-center justify-center overflow-hidden bg-gray-50 p-4">
+                                <img
+                                    src={images}
+                                    alt={`Image for ${title}`}
+                                    className="h-full w-full object-contain transition-transform
+                                    duration-500 group-hover:scale-105"
+                                />
                             </div>
 
+                            {/* Content */}
+                            <div className="flex flex-1 flex-col p-8">
+
+                                {/* Accent line */}
+                                <div className="mb-4 h-1 w-16 rounded-full bg-[#D36135]"></div>
+
+                                <h3 className="mb-4 text-2xl font-bold leading-snug text-[#09234A]">
+                                    {title}
+                                </h3>
+
+                                <p className="text-base leading-8 text-gray-600">
+                                    {text}
+                                </p>
+
+                            </div>
                         </article>
                     ))}
                 </div>

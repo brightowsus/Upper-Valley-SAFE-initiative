@@ -15,7 +15,7 @@ const lessons = [
  
 function FeaturedProgram() {
   return (
-    <section className="bg-white">
+    <section className="bg-[#F2F3F5]">
       <div className="grid w-full items-center gap-12 px-6 py-16 sm:px-10 lg:grid-cols-2 lg:gap-20 lg:px-16 lg:py-20">
         {/* Image placeholder here */}
         <img src={featuredprogramimage} alt="Safety Heroes lesson in a Madison School District classroom" 
@@ -55,7 +55,7 @@ function FeaturedProgram() {
 
             {/* Remember to add links in later */}
             <a
-              href="#"
+              href="/safety-heroes"
               className="rounded-lg bg-[#09234A] px-6 py-3.5 text-center font-semibold text-white shadow-sm transition hover:bg-[#0d3169]"
             >
               See how Safety Heroes works

@@ -54,7 +54,7 @@ function WhatStudentsLearn() {
     <section className="bg-[#F2F3F5]">
       <div className="w-full px-6 py-16 sm:px-10 lg:px-16 lg:py-20">
         <h2 className="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
-          What students learn
+          What Students Learn
         </h2>
         <p className="mt-4 max-w-3xl text-lg leading-8 text-gray-600">
           Designed for children ages 7–11, Safety Heroes uses age-appropriate
@@ -79,7 +79,7 @@ function WhatStudentsLearn() {
           {skills.map(({ title, text, Icon }, i) => (
             <li
               key={title}
-              className="rounded-xl border-2 border-gray-200 bg-white p-6 transition hover:-translate-y-1 hover:border-[#09234A] hover:shadow-lg"
+              className="rounded-xl border-2 border-gray-200 bg-white p-6"
             >
               <div className="flex items-center justify-between">
                 <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#09234A]/10 text-xl text-[#09234A]">
