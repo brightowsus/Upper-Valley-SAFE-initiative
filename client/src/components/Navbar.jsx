@@ -85,7 +85,7 @@ function Navbar() {
 
           {/* Desktop menu */}
           <div className="hidden shrink-0 items-center gap-6 xl:flex 2xl:gap-10">
-            <ul className="flex items-center gap-6 text-[15px] font-medium text-gray-800 2xl:gap-10">
+            <ul className="flex items-center gap-6 text-[18px] font-medium text-gray-800 2xl:gap-10">
               {links.map(({ label, dropdown, href, children }) => {
                 const hasMenu = Boolean(children);
                 return (
@@ -113,7 +113,7 @@ function Navbar() {
                         <ul className="w-56 overflow-hidden rounded-xl border border-gray-200 bg-white py-2 shadow-xl">
                           {children.map((child) => (
                             <li key={child.label}>
-                              <a href={child.href} className="block px-5 py-2.5 text-[15px] font-medium text-gray-800
+                              <a href={child.href} className="block px-5 py-2.5 text-[18px] font-medium text-gray-800
                               transition-colors hover:bg-[#09234A]/5 hover:text-[#09234A] focus-visible:bg-[#09234A]/5
                               focus-visible:outline-none">
                                 {child.label}
@@ -129,7 +129,7 @@ function Navbar() {
               })}
             </ul>
 
-            <Link to="/donate" className="whitespace-nowrap rounded-lg bg-[#09234A] px-8.5 py-2.5 text-[15px] font-semibold text-white shadow-sm 
+            <Link to="/donate" className="whitespace-nowrap rounded-lg bg-[#09234A] px-8.5 py-2.5 text-[18px] font-semibold text-white shadow-sm 
             transition hover:bg-[#0d3169] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 
             focus-visible:outline-[#09234A]">
               Donate
