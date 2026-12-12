@@ -17,7 +17,7 @@ const ContactLocation = () => {
 
         <div className="md:pl-5">
           <h2 className="mb-3 text-2xl font-bold text-[#111827] sm:text-3xl">
-            We come to you
+            We Come To You
           </h2>
 
           <p className="mb-4 text-base leading-7 text-[#203d63]">
