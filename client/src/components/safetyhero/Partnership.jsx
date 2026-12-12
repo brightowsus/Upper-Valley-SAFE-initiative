@@ -1,6 +1,6 @@
 
 
-
+// Talks about the partners, but also has a quote of the right of the paragraph.
 function Partnership() {
   return (
     <section className="bg-white">

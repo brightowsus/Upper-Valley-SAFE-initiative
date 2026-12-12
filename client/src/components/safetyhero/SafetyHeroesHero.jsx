@@ -5,9 +5,10 @@ import herophoto from "../../assets/images/abouthero_image.avif";
 // To use a photo: import it and set it here, e.g.
 // import heroPhoto from "../../assets/images/safety-heroes-lesson.webp";
 // const HERO_IMAGE = heroPhoto;
+
 const HERO_IMAGE = herophoto;
 
-//Add photo abouthero_image
+// Hero of the safety heroes course page. 
 
 function SafetyHeroesHero() {
   return (

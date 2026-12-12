@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react';
 import './QuoteSlider.css';
 
+
+// These are all the quotes in the quote slider
 const quotes = [
   {
     quote: "Perpetrators are relentless in finding ways to reach and exploit our children, and we must be just as relentless in protecting them.",

@@ -5,6 +5,11 @@ import { pastEvents } from "./data/PastEventData";
 // Which icon each card gets, based on its `type` in PastEventData.js
 const icons = { recap: FaCamera, video: FaVideo };
 
+
+// THIS USES PastEventData!!!! NOT EventPageData.
+// Grabs past events in the PageEventData.js and shows it at the bottom of the page 
+// using title, photo, and description. Then when they select the past event card
+// it will take them to the individual page, all of the individual pages are videos.
 function PastEvents() {
   return (
     <section className="bg-white">

@@ -1,3 +1,4 @@
+// Specific icons
 import {
   FaUserShield,
   FaLightbulb,
@@ -16,6 +17,8 @@ const methods = [
   { label: "Role play", Icon: FaUsers },
 ];
 
+
+// All the skills that are taught in the safety hero course
 const skills = [
   {
     title: "Safe, trusted adults",
@@ -63,6 +66,7 @@ function WhatStudentsLearn() {
           will learn how to:
         </p>
 
+        {/*Puts icons, title, description in its own space */}
         <ul className="mt-6 flex flex-wrap gap-3">
           {methods.map(({ label, Icon }) => (
             <li

@@ -1,15 +1,16 @@
 import keepkidssafe from "../../assets/images/safety-phone.webp";
 
+//This function is the hero in the events and workshop page
 function EventHero() {
-    return(
+    return (
         <section className="bg-white">
             <div className="w-full px-6 pb-14 pt-6 sm:px-10 lg:px-16 lg:pb-20">
                 <nav aria-label="Breadcrumb" className=" text-xs text-gray-500">
                     <a href="/contact" className="text-[#09234A] underline underline-offset-2-hover:text-[#EE4024]">
-                    Home
+                        Home
                     </a>{" "}
                     / <span aria-current="page">
-                    Events &amp; workshops
+                        Events &amp; workshops
                     </span>
                 </nav>
 
@@ -34,11 +35,12 @@ function EventHero() {
                         </div>
                     </div>
 
+
+                    {/* This needs to be changed to follow the data in the EventPageData.js*/}
                     <article className="overflow-hidden rounded-2xl border-2 border-gray-200 bg-white
                     shadow-lg transition hover:border-[#09234A]">
-                        {/* needs to put a real photo later*/}
 
-                        <img src={keepkidssafe} alt="Keep Kids Safe" className="aspect-[4/3] w-full object-cover"/>
+                        <img src={keepkidssafe} alt="Keep Kids Safe" className="aspect-[4/3] w-full object-cover" />
                         <div className="flex gap-5 p-6">
                             <div className="flex h=16 w-16 shrink-0 flex-col items-center justify-center rounded-lg
                             border-2 border-[#09234A] text[#09234A]" aria-hidden="true">

@@ -1,11 +1,14 @@
 import { useMemo, useState } from "react";
 
+// Grabs details from the EventPageData.js
 import {
   eventPages as events,
   toDate,
   isPast,
 } from "./data/EventPageData";
  
+
+// Filters
 const filters = [
   { id: "all", label: "All" },
   { id: "workshop", label: "Community workshops" },
