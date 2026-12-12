@@ -1,4 +1,4 @@
-import digitalSafety from "../../assets/images/digital-safety.webp"
+import digitalSafetyworkshop from "../../assets/images/nov-workshop.webp"
 import safetylogo from "../../assets/images/safetyhero-logo.webp"
 
 
@@ -12,7 +12,7 @@ const topics = [
             "faith-based leaders, and community organizations with the knowledge and practical tools to protect children. " +
             "Our presentations address online safety, healthy technology habits, grooming, exploitation prevention, and building safer " +
             "environments for children and families.",
-        images: digitalSafety
+        images: digitalSafetyworkshop
     },
     {
         title: "Safety Heroes Program",
