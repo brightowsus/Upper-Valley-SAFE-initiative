@@ -2,23 +2,24 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { HiMenu, HiX } from "react-icons/hi";
-import UVSI_logo from "../assets/images/UVSI_logo.png";
+import UVSI_logo from "../assets/images/UVSI_logo.webp";
 
 const links = [
-  { label: "About Us", dropdown: true, href:"/about", children: [
-    {
-      label: "Our Team", href: "/our-team"
-    },
-    {
-      label: "Our Community", href: "/community"
-    }
-  ], 
-},
-  { label: "Safety Heroes Course", dropdown: false, href:"/safety-heroes" },
+  {
+    label: "About Us", dropdown: true, href: "/about", children: [
+      {
+        label: "Our Team", href: "/our-team"
+      },
+      {
+        label: "Our Community", href: "/community"
+      }
+    ],
+  },
+  { label: "Safety Heroes Course", dropdown: false, href: "/safety-heroes" },
   { label: "Events & Workshops", dropdown: false, href: "/events" },
-//  { label: "Resources", dropdown: true, href:"#"},  // MAYBE ADD LATER
-//  { label: "Get Involved", dropdown: true, href:"#" }, // MAYBE ADD LATER
-  { label: "Contact", dropdown: false, href:"/contact" },
+  //  { label: "Resources", dropdown: true, href:"#"},  // MAYBE ADD LATER
+  //  { label: "Get Involved", dropdown: true, href:"#" }, // MAYBE ADD LATER
+  { label: "Contact", dropdown: false, href: "/contact" },
 ];
 
 function Navbar() {

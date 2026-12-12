@@ -2,9 +2,9 @@ import heroImage from "../../assets/images/abouthero_image.avif";
 
 const AboutHero = ({
   homeHref = "/",
-  teamHref = "#team",
-  workshopHref = "#workshops",
-  
+  teamHref = "/our-team",
+  workshopHref = "/workshops",
+
 }) => {
   return (
     <section className="w-full bg-white px-5 py-10 text-gray-900 sm:px-8 lg:py-14">

@@ -42,7 +42,7 @@ function SafetyHeroesHero() {
                 href="/contact"
                 className="rounded-lg bg-[#EE4024] px-6 py-3.5 text-center font-semibold text-white shadow-sm transition hover:bg-[#d9361d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
-                Bring Safety Heroes to your school
+                Bring Safety Heroes to Your School
               </a>
             </div>
           </div>

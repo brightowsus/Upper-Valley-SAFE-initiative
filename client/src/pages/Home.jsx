@@ -10,22 +10,31 @@ import Partners from "../components/homepage/Partners";
 import CrisisHelp from "../components/homepage/Crisishelp";
 import { Helmet } from "react-helmet-async";
 
-<Helmet>
-  <title>
-    Upper Valley SAFE Initiative | Child Abuse Prevention
-  </title>
-
-  <meta
-    name="description"
-    content="Helping protect children, strengthen families, and build safer communities throughout the Upper Valley."
-  />
-</Helmet>
-
-
 
 function Home() {
   return (
     <>
+
+      <Helmet>
+        <title>
+          Upper Valley SAFE Initiative | Child Abuse Prevention
+        </title>
+
+        <meta
+          name="description"
+          content="Helping protect children, strengthen families, and build safer communities throughout the Upper Valley."
+        />
+
+        <meta
+          property="og:title"
+          content="Homepage | Upper Valley SAFE Initiative"
+        />
+
+        <meta
+          property="og:description"
+          content="Learning more about how to help children use technology safely and building a safe community throughout the Upper Valley"
+        />
+      </Helmet>
       <Navbar />
 
       <main className="pt-20">

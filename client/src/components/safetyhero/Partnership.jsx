@@ -20,14 +20,20 @@ function Partnership() {
             </p>
           </div>
 
-{/* Quote */}
-          <ul className="space-y-4">
-            <h2 className="text-4xl font-extrabold leading-tight tracking-tight sm:text-3xl">
-              "What we do at UVSI protects kids physically and mentally, creating stronger, more resilient people, and I want to be part of that. No amount of time could be worth more."
-            </h2>
-          </ul>
+          {/* Quote */}
+          <figure className="rounded-2xl border-l-8 border-[#EE4024] bg-[#F2F3F5] p-8 sm:p-10">
+            <blockquote className="text-xl font-medium italic leading-relaxed text-gray-900 sm:text-2xl">
+              “By coming together as educated, connected communities, we can
+              equip children with the knowledge and practical tools they need to
+              protect themselves, make safe choices, and navigate an
+              increasingly complex digital world, and build healthy human
+              relationships.”
+            </blockquote>
+            <figcaption className="mt-6 font-bold text-[#09234A]">
+              ~ Kristin Coleman
+            </figcaption>
+          </figure>
         </div>
-
         <p className="mt-12 border-l-4 border-[#EE4024] pl-6 text-2xl font-extrabold tracking-tight text-[#09234A] sm:text-3xl">
           The Goal Is Always Prevention.
         </p>

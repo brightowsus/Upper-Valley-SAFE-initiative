@@ -1,4 +1,4 @@
-import UVSI_logo from "../assets/images/UVSI_logo.png";
+import UVSI_logo from "../assets/images/UVSI_logo.webp";
 import {
   FaFacebookF,
   FaInstagram,
