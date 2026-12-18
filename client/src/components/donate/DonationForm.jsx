@@ -61,7 +61,7 @@ const DonationForm = () => {
   };
 
   return (
-    <div className="h-fit w-full rounded-lg border border-[#26313d] bg-white p-5 sm:p-6">
+    <div className="h-fit w-full rounded-lg border border-[#26313d] bg-white p-5 sm:p-6 lg:mt-26">
       <h2 className="mb-5 text-xl font-bold text-[#111827]">
         Choose your gift
       </h2>
