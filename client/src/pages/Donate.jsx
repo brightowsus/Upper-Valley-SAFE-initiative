@@ -5,6 +5,10 @@ import Footer from "../components/Footer";
 import DonateHero from "../components/donate/DonateHero";
 import DonationForm from "../components/donate/DonationForm";
 import DonationImpact from "../components/donate/DonationImpact";
+import OtherWaysToGive from "../components/donate/OtherWaysToGive";
+import BusinessSponsorLevels from "../components/donate/BusinessSponsorLevels";
+import DonorTestimonial from "../components/donate/DonorTestimonial";
+import FAQ from "../components/donate/FAQ";
 
 const Donate = () => {
   return (
@@ -37,7 +41,10 @@ const Donate = () => {
 
       {/* Full-width donation impact sections */}
       <DonationImpact />
-
+      <OtherWaysToGive/>
+      <BusinessSponsorLevels />
+      <DonorTestimonial />
+      <FAQ />
       <Footer />
     </>
   );

@@ -75,16 +75,14 @@ const DonationImpact = () => {
               <div className="w-[5%] bg-[#e1e5e8]"></div>
             </div>
 
-            <div className="flex flex-wrap gap-x-6 gap-y-2 text-xs font-medium text-gray-900">
-              <span>[00%] programs</span>
-              <span>[00%] operations</span>
-              <span>[00%] fundraising</span>
-            </div>
+{/*
+  <div className="flex flex-wrap gap-x-6 gap-y-2 text-xs font-medium text-gray-900">
+    <span>[00%] programs</span>
+    <span>[00%] operations</span>
+    <span>[00%] fundraising</span>
+  </div>
+*/}
 
-            <p className="mt-3 text-xs text-gray-500">
-              Replace these placeholders with verified financial allocation
-              figures before publishing.
-            </p>
           </div>
 
           {/* Right Information Card */}
