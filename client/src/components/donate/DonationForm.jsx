@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 
 const DonationForm = () => {
@@ -10,9 +9,7 @@ const DonationForm = () => {
 
   const amounts = [10, 20, 30];
 
-  const selectedAmount = customAmount.trim()
-    ? Number(customAmount)
-    : amount;
+  const selectedAmount = customAmount.trim() ? Number(customAmount) : amount;
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -43,7 +40,7 @@ const DonationForm = () => {
             amount: donationAmount,
             frequency,
           }),
-        }
+        },
       );
 
       const data = await response.json();
@@ -76,7 +73,10 @@ const DonationForm = () => {
             <button
               key={option}
               type="button"
-              onClick={() => setFrequency(option)}
+              onClick={() => {
+                setFrequency(option);
+                setError("");
+              }}
               className={`rounded-md border px-3 py-2 text-sm font-semibold transition ${
                 frequency === option
                   ? "border-[#111827] bg-[#111827] text-white"
@@ -167,8 +167,8 @@ const DonationForm = () => {
         )}
 
         <p className="mt-3 text-center text-[12px] leading-4 text-[#718096]">
-          Secure checkout powered by Stripe. Confirm tax-deductible status
-          with the organization.
+          Secure checkout powered by Stripe. Confirm tax-deductible status with
+          the organization.
         </p>
       </form>
     </div>
