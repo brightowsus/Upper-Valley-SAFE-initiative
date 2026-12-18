@@ -107,7 +107,7 @@ const Contact = () => {
 
               <p className="mt-3 max-w-[850px] text-sm leading-6 text-[#203d63]">
                 Questions, partnerships, or a workshop for your school, church
-                or group? We'd love to hear from you. Reply within 24hours .
+                or group? We'd love to hear from you. Reply within 48hours .
               </p>
             </div>
 
@@ -265,10 +265,7 @@ const Contact = () => {
                   <p className="leading-5">Rexburg, ID 83440</p>
                 </div>
 
-                <div className="mb-4">
-                  <h3 className="mb-1 font-bold text-[#111827]">Hours</h3>
-                  <p>[Add office or response hours, if applicable]</p>
-                </div>
+
 
                 <div>
                   <h3 className="mb-2 font-bold text-[#111827]">Follow us</h3>
