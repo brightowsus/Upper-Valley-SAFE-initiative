@@ -157,7 +157,7 @@ function EventContent({ event }) {
               )}
             </div>
 
-            {/* photo if there is one, otherwise the date panel */}
+            {/* photo if there is one, otherwise it will show the date*/}
             {event.image ? (
               <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#0d3169] 
               via-[#09234A] to-[#061a38] p-3 shadow-xl sm:p-4 lg:p-5">

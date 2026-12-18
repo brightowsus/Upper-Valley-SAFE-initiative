@@ -1,50 +1,75 @@
-// REMEMBER TO CHANGE QUOTES LATER
+import { useState, useEffect } from 'react';
+import './QuoteSlider.css';
 
+
+// These are all the quotes in the quote slider
 const quotes = [
-    {
-        quote: "[Quote from a parent who attended a workshop: What changed a home afterward]",
-        name: "[Name], [role], [School]",
-    },
-    {
-        quote: "[Quote from a parent who attended a workshop: What changed a home afterward]",
-        name: "[Name], [role], [School]",
-    },
+  {
+    quote: "Perpetrators are relentless in finding ways to reach and exploit our children, and we must be just as relentless in protecting them.",
+    name: "Kristin Coleman",
+  },
+  {
+    quote: "I just think that parents need to get more informed about the weapon they are handing their kids. They need to understand the danger that is involved.",
+    name: "Lieutenant Dustin Hirschi",
+  },
+  {
+    quote: "If parents or kids could literally see the dangerous individuals that are communicating with them at the other end, we’d all be more diligent at obstructing tech from kids and ourselves!!",
+    name: "Steffanie Jensen",
+  },
+  {
+    quote: "Every day, our children are navigating things that many of us never had to face growing up. Being able to help our kids recognize" + 
+    " potential dangers, make informed choices, and feel empowered to protect themselves is incredibly meaningful to me.",
+    name: "Meghan Overson",
+  },
+  {
+    quote: "The data overwhelming shows that cell phones and apps have been absolute joy and experience blockers while disproportionately hurting young people." + 
+    " We can all revisit our relationships with tech to create space for real world, healthy, connections with people.",
+    name: "Scott Pope",
+  },
+  {
+    quote: "We take action when our children are in harms way at school and society.  Discussions about online safety should start" + 
+    " early and be frequent in our homes. Children want and need the tools to defend themselves.",
+    name: "Lynda Hawkes",
+  },
+  
 ];
 
-function Testimonials() {
+// Duplicate quotes to create a seamless loop
+const displayQuotes = [...quotes, ...quotes];
+
+export default function QuoteSlider() {
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentIndex((prevIndex) => (prevIndex + 1) % quotes.length);
+    }, 5000); // Change quote every 5 seconds
+
+    return () => clearInterval(timer);
+  }, []);
+
   return (
-    <section className="bg-white">
-      <div className="w-full px-6 py-16 sm:px-10 lg:px-16 lg:py-20">
-        <h2 className="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
-          What families and educators say
-        </h2>
-        <p className="mt-3 text-gray-600">
-          Has Upper Valley SAFE made a difference for your family, school or
-          group?{" "}
-          <a
-            href="#"
-            className="font-bold text-[#09234A] underline underline-offset-4 transition hover:text-[#EE4024]"
-          >
-            Share your story
-          </a>
-          .
-        </p>
- 
-        <div className="mt-10 grid gap-10 md:grid-cols-2">
-          {quotes.map(({ quote, name }) => (
-            <figure key={name} className="border-l-4 border-[#EE4024] pl-6">
-              <blockquote className="text-xl font-semibold leading-relaxed text-gray-900">
-                “{quote}”
+    <div className="slider-window">
+      <h2 className="text-34xl font-extrabold tracking-tight text-gray-900 sm:text-4xl pb-6 pl-7">
+        Quotes
+      </h2>
+      <div
+        className="slider-track"
+        style={{
+          transform: `translateX(-${currentIndex * 50}%)`,
+        }}
+      >
+        {displayQuotes.map((quote, index) => (
+          <div className="slide" key={index}>
+            <div className="quote-box">
+              <blockquote>
+                "{quote.quote}"
               </blockquote>
-              <figcaption className="mt-4 text-sm text-gray-600">
-                {name}
-              </figcaption>
-            </figure>
-          ))}
-        </div>
+              <cite>— {quote.name}</cite>
+            </div>
+          </div>
+        ))}
       </div>
-    </section>
+    </div>
   );
 }
- 
-export default Testimonials;

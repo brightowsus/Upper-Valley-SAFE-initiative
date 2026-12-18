@@ -9,20 +9,31 @@ import RequestPres from "../components/Eventsworshops/RequestPres";
 import PastEvents from "../components/Eventsworshops/PastEvents";
 import { Helmet } from "react-helmet-async";
 
-<Helmet>
-  <title>
-    Upper Valley SAFE Initiative | Events and Workshops
-  </title>
-
-  <meta
-    name="description"
-    content="The events and workshops of what the Upper Valley SAFE Initiative does."
-  />
-</Helmet>
-
 function EventsAndWorkshops() {
   return (
     <>
+
+      <Helmet>
+        <title>
+          Events and Workshops | Upper Valley SAFE Initiative
+        </title>
+
+        <meta
+          name="description"
+          content="The events and workshops of what the Upper Valley SAFE Initiative does."
+        />
+
+        <meta
+          property="og:title"
+          content="Events and Workshops | Upper Valley SAFE Initiative"
+        />
+
+        <meta
+          property="og:description"
+          content="Learning about new and old workshops and events that are happening
+          with the Upper Valley SAFE Initiative. Get Tickets and RSVP for events."
+        />
+      </Helmet>
       <Navbar />
 
       <main className="pt-20">
@@ -33,8 +44,8 @@ function EventsAndWorkshops() {
         <AwarenessMonth />
         <RequestPres />
         <PastEvents />
-        
-        
+
+
       </main>
 
       <Footer />

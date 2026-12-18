@@ -29,16 +29,16 @@ const faqs = [
 
 const ContactFAQ = () => {
   return (
-    <section className="w-full bg-white px-5 py-14 sm:px-8 lg:py-16">
+    <section className="w-full bg-[#f1f3f5] px-5 py-14 sm:px-8 lg:py-16">
       <div className="mx-auto grid max-w-[1074px] grid-cols-1 gap-10 md:grid-cols-[0.75fr_1.25fr] md:gap-16">
         <div>
 
           <h2 className="mb-4 max-w-[300px] text-3xl font-bold leading-tight text-[#111827] sm:text-4xl">
-            Frequently asked questions
+            Frequently Asked Questions
           </h2>
 
           <p className="text-base text-[#203d63]">
-            Before you write.
+            Before You Write.
           </p>
         </div>
 

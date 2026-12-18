@@ -1,7 +1,7 @@
 
 const ContactLocation = () => {
   return (
-    <section className="w-full bg-[#f1f3f5] px-5 py-12 sm:px-8 lg:py-16">
+    <section className="w-full bg-white px-5 py-12 sm:px-8 lg:py-16">
       <div className="mx-auto grid max-w-[1074px] grid-cols-1 items-center gap-8 md:grid-cols-[1.25fr_0.75fr] md:gap-10">
         <div className="h-[260px] w-full overflow-hidden rounded-lg border border-[#d1d8e0] sm:h-[300px]">
           <iframe
@@ -17,7 +17,7 @@ const ContactLocation = () => {
 
         <div className="md:pl-5">
           <h2 className="mb-3 text-2xl font-bold text-[#111827] sm:text-3xl">
-            We come to you
+            We Come To You
           </h2>
 
           <p className="mb-4 text-base leading-7 text-[#203d63]">

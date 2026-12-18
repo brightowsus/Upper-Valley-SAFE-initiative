@@ -76,11 +76,11 @@ const SafeSection = () => {
                 {item.letter}
               </span>
 
-              <h3 className="mb-2 text-[16px] font-bold leading-tight text-[#111827]">
+              <h3 className="mb-2 text-[18px] font-bold leading-tight text-[#111827]">
                 {item.title}
               </h3>
 
-              <p className="text-[12px] leading-[1.65] text-[#203d63]">
+              <p className="text-[14px] leading-[1.65] text-[#203d63]">
                 {item.description}
               </p>
             </article>
@@ -89,7 +89,7 @@ const SafeSection = () => {
 
         {/* Guiding values */}
         <div className="mt-11">
-          <h2 className="mb-5 text-[18px] font-bold tracking-[-0.3px] text-[#111827]">
+          <h2 className="mb-5 text-[20px] font-bold tracking-[-0.3px] text-[#111827]">
             We're also guided by
           </h2>
 
@@ -99,11 +99,11 @@ const SafeSection = () => {
                 key={value.title}
                 className="border-t-2 border-[#303030] pt-3"
               >
-                <h3 className="mb-1 text-[13px] font-bold text-[#111827]">
+                <h3 className="mb-1 text-[16px] font-bold text-[#111827]">
                   {value.title}
                 </h3>
 
-                <p className="text-[12px] leading-[1.6] text-[#203d63]">
+                <p className="text-[14px] leading-[1.6] text-[#203d63]">
                   {value.description}
                 </p>
               </article>

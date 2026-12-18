@@ -1,6 +1,9 @@
 import heroImage from "../../assets/images/close-up-girl-with-parent-tablet.webp";
-import { FaArrowRight } from "react-icons/fa";
- 
+//import { FaArrowRight } from "react-icons/fa";
+
+
+// Hero of the homepage
+
 function Hero() {
   return (
     <section className="overflow-hidden bg-white">
@@ -10,39 +13,33 @@ function Hero() {
           <p className="text-sm font-semibold uppercase tracking-widest text-gray-600">
             Protecting kids in a digital world
           </p>
- 
+
           <h1 className="mt-4 text-4xl font-extrabold leading-[1.08] tracking-tight text-gray-900 sm:text-5xl lg:text-6xl">
             Internet Safety and Child Exploitation Prevention for Eastern Idaho
             Families
           </h1>
- 
+
           <p className="mt-6 max-w-xl text-lg leading-8 text-gray-600">
             We give families, educators and communities the tools to keep kids
             safe online and in the real world, and to prevent exploitation
             before it happens. Every workshop, school program and parent guide
             we offer is free.
           </p>
- 
+
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
             <a
-              href="#"
+              href="/events"
               className="rounded-lg bg-[#09234A] px-6 py-3.5 text-center font-semibold text-white shadow-sm transition hover:bg-[#0d3169] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#09234A]"
             >
-              See the next free workshop
-            </a>
-            <a
-              href="#"
-              className="rounded-lg border-2 border-[#09234A] px-6 py-3.5 text-center font-semibold text-[#09234A] transition hover:bg-[#09234A]/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#09234A]"
-            >
-              Read the parent guides
+              See The Next Free Workshop
             </a>
           </div>
- 
+
           <p className="mt-6 text-sm text-gray-500">
             Volunteer-Supported· Free for families · Based in Rexburg, serving Eastern Idaho
           </p>
         </div>
- 
+
         {/* Image and Card*/}
         <div className="relative mb-10 lg:mb-0">
           <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#0d3169] via-[#09234A] 
@@ -54,7 +51,13 @@ function Hero() {
               className="relative aspect-[5/4] w-full rounded-3xl object-cover shadow-2xl ring-4 ring-white/10"
             />
           </div>
- 
+
+
+          {/*      THIS IS WHERE YOU CAN HAVE A CARD POP UP ON THE HERO IMAGE THAT SHOWS THE NEXT WORKSHOP.  
+          I COMMENTED IT OUT FOR NOW, BUT YOU CAN UNCOMMENT AND USE IT IF YOU WANT.  MAKE SURE TO IMPORT THE ARROW ICON ABOVE.
+
+          ALSO YOU WOULD NEED TO LINK IT TO THE EventPageData.js SO YOU DON'T HAVE TO KEEP CHANGING IT
+          
           <div className="absolute -bottom-10 left-4 w-[17.5rem] rounded-xl bg-white p-5 shadow-2xl ring-1 ring-black/5 sm:w-80 lg:-left-8">
             <p className="text-xs font-semibold text-gray-500">
               Next community workshop
@@ -68,17 +71,19 @@ function Hero() {
               Madison Jr. High, Rexburg · Free
             </p>
             <a
-              href="#"
+              href="/events/keep-rexburg-kids-safe"
               className="mt-3 inline-flex items-center gap-2 text-sm font-bold text-[#09234A] underline underline-offset-4 transition hover:text-[#EE4024]"
             >
               RSVP
               <FaArrowRight className="text-xs" aria-hidden="true" />
             </a>
           </div>
+*/}
+
         </div>
       </div>
     </section>
   );
 }
- 
+
 export default Hero;

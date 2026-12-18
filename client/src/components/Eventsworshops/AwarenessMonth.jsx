@@ -1,5 +1,7 @@
 import officalsphoto from "../../assets/images/group-photo-april-workshop.webp";
 
+// This function is the april awareness month in the workshop page.
+
 function AwarenessMonth() {
   return (
     <section className="bg-white">
@@ -25,13 +27,16 @@ function AwarenessMonth() {
               a Digital World, with a keynote by board director Scott Pope.
             </p>
 
-            {/* TODO: link to the contact page */}
+
+{/* MAYBE KEEP FOR LATER. We wanted to add a weekly or monthly newspaper where people can subscribe to. 
             <a
-              href="#"
+              href="/contact"
               className="mt-6 inline-block rounded-lg bg-[#09234A] px-6 py-3 font-semibold text-white transition hover:bg-[#0d3169]"
             >
               Follow Us For April Updates
             </a>
+*/}
+
           </div>
         </article>
       </div>
