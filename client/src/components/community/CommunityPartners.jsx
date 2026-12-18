@@ -1,14 +1,40 @@
-
+import madisonLogo from "../../assets/images/partners/madisonLogo.webp";
+import icacLogo from "../../assets/images/partners/icac-task-force.webp";
+import sheriffLogo from "../../assets/images/partners/sheriff-county.webp";
 
 const partners = [
-  "Madison School District",
-  "ICAC Task Force",
-  "[Law enforcement partner]",
-  "[Law enforcement partner]",
-  "[Healthcare partner]",
-  "[Mental health partner]",
-  "[Faith community partner]",
-  "[Business sponsor]",
+  {
+    name: "Madison School District",
+    logo: madisonLogo,
+  },
+  {
+    name: "ICAC Task Force",
+    logo: icacLogo,
+  },
+  {
+    name: "Law enforcement partner",
+    logo: sheriffLogo,
+  },
+  {
+    name: "Law enforcement partner",
+    logo: null,
+  },
+  {
+    name: "Healthcare partner",
+    logo: null,
+  },
+  {
+    name: "Mental health partner",
+    logo: null,
+  },
+  {
+    name: "Faith community partner",
+    logo: null,
+  },
+  {
+    name: "Business sponsor",
+    logo: null,
+  },
 ];
 
 const CommunityPartners = () => {
@@ -41,41 +67,27 @@ const CommunityPartners = () => {
           </a>
         </div>
 
-        {/* Partner logos */}
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {/* Partner Logo Images */}
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {partners.map((partner, index) => (
             <div
               key={index}
-              className="relative flex h-[66px] items-center justify-center overflow-hidden border border-[#cbd2d9] bg-[#e3e7eb]"
+              className="flex h-[120px] items-center justify-center overflow-hidden rounded-md border border-[#e0e4e8] bg-white p-5 transition duration-300 hover:border-[#17345f] hover:shadow-sm"
             >
-              {/* Placeholder diagonal lines */}
-              <svg
-                className="absolute inset-0 h-full w-full"
-                viewBox="0 0 200 66"
-                preserveAspectRatio="none"
-                aria-hidden="true"
-              >
-                <line
-                  x1="0"
-                  y1="0"
-                  x2="200"
-                  y2="66"
-                  stroke="#cbd2d9"
-                  strokeWidth="1"
+              {partner.logo ? (
+                <img
+                  src={partner.logo}
+                  alt={`${partner.name} logo`}
+                  className="h-full w-full object-contain"
+                  loading="lazy"
                 />
-                <line
-                  x1="200"
-                  y1="0"
-                  x2="0"
-                  y2="66"
-                  stroke="#cbd2d9"
-                  strokeWidth="1"
-                />
-              </svg>
-
-              <span className="relative z-10 bg-white px-2 py-1 text-center text-[10px] text-[#41679c]">
-                {partner}
-              </span>
+              ) : (
+                <div className="flex h-full w-full items-center justify-center">
+                  <span className="text-center text-xs font-medium text-gray-400">
+                    {partner.name}
+                  </span>
+                </div>
+              )}
             </div>
           ))}
         </div>
