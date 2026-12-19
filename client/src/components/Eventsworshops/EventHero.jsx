@@ -1,4 +1,4 @@
-import keepkidssafe from "../../assets/images/safety-phone.webp";
+import meemaw from "../../assets/images/craftnight.webp";
 
 //This function is the hero in the events and workshop page
 function EventHero() {
@@ -40,7 +40,7 @@ function EventHero() {
                     <article className="overflow-hidden rounded-2xl border-2 border-gray-200 bg-white
                     shadow-lg transition hover:border-[#09234A]">
 
-                        <img src={keepkidssafe} alt="Keep Kids Safe" className="aspect-[4/3] w-full object-cover" />
+                        <img src={meemaw} alt="Meemaw" className="aspect-[4/3] w-full object-cover"/>
                         <div className="flex gap-5 p-6">
                             <div className="flex h=16 w-16 shrink-0 flex-col items-center justify-center rounded-lg
                             border-2 border-[#09234A] text[#09234A]" aria-hidden="true">

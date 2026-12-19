@@ -1,6 +1,6 @@
 // Photos for the cards. Put the image in src/assets/images, import it here,
 // then use it as `image` below. (Path is three folders up from this file.)
-import recapPhoto from "../../../assets/images/group-photo-april-workshop.webp";
+import recapPhoto from "../../../assets/images/police-conference.webp";
 import scottpope from "../../../assets/images/keynote-scott-pope.webp";
 
 // ─────────────────────────────────────────────────────────────────────────────
