@@ -1,4 +1,4 @@
-import { getUpcomingEvents, toDate } from "../Eventsworshops/data/EventPageData";
+import { getUpcomingEvents, toDate } from "../eventsworkshops/data/EventPageData";
 
 // How many events to show on the homepage
 const MAX_EVENTS = 3;
@@ -7,7 +7,7 @@ function UpcomingEvents() {
     // Soonest first. Events drop off on their own once their date passes.
     const events = getUpcomingEvents().slice(0, MAX_EVENTS);
 
-    return(
+    return (
         <section className="bg-[#F2F3F5]">
             <div className="w-full px-6 py-16 sm:px-10 lg:px-16 lg:py-20">
                 <div className="flex items-end justify-between gap-6">

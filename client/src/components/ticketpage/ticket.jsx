@@ -1,4 +1,4 @@
-import {toDate} from "../Eventsworshops/data/EventPageData.js";
+import { toDate } from "../eventsworkshops/data/EventPageData.js";
 
 
 // The bars are for decoration not real barcodes
@@ -17,7 +17,7 @@ function barcodeWidths(code, count = 62) {
 }
 
 // One ticket
-function Ticket({event, ticket, type = "General admission", notchClass = "bg-white"}){
+function Ticket({ event, ticket, type = "General admission", notchClass = "bg-white" }) {
     const date = toDate(event.date).toLocaleString("en-US", {
         month: "long",
         day: "numeric",
@@ -27,7 +27,7 @@ function Ticket({event, ticket, type = "General admission", notchClass = "bg-whi
     const widths = barcodeWidths(ticket.code);
 
     const fields = [
-        { 
+        {
             label: "Date", value: date
         },
         {
@@ -38,15 +38,15 @@ function Ticket({event, ticket, type = "General admission", notchClass = "bg-whi
         },
     ];
 
-    return(
+    return (
         <article aria-label={`Ticket ${ticket.no} for ${event.title}`} className="relative flex
         flex-col overflow-hidden rounded-2xl bg-[#14284B] sm:flex-row">
             {/* This is the main part*/}
             <div className="flex flex-1 flex-col justify-between gap-8 p-6 text-[#F4EFE3] sm:p-8">
                 <div className="flex items-start justify-between gap-4">
                     <div className="flex items-center gap-3">
-                        <svg width="40" height = "40" viewBox = "0 0 40 40" fill="none" aria-hidden="true" className="shrink-0">
-                            <circle cx = "20" cy="20" r = "19" stroke="#E2A33B" strokeWidth="2">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true" className="shrink-0">
+                            <circle cx="20" cy="20" r="19" stroke="#E2A33B" strokeWidth="2">
 
                             </circle>
                             <path d="M6 29 L16 14 L22 22 L26 17 L34 29 Z" fill="#E2A33B">
@@ -81,8 +81,8 @@ function Ticket({event, ticket, type = "General admission", notchClass = "bg-whi
                 </div>
 
                 <dl className="grid gap-4 sm:grid-cols-3">
-                    {fields.map(({ label, value}) => (
-                        <div key = {label}> 
+                    {fields.map(({ label, value }) => (
+                        <div key={label}>
                             <dt className="text-[11px] tracking-[0.18em] text-[#F4EFE3]/70">
                                 {label.toUpperCase()}
                             </dt>
@@ -128,8 +128,9 @@ function Ticket({event, ticket, type = "General admission", notchClass = "bg-whi
                 <div>
                     <div className="flex h-14 items-stretch justify-center" aria-hidden="true">
                         {widths.map((w, i) => (
-                            <span key={i} style={{ width: `${w}px`, backgroundColor: i % 2 === 0 ? "#14284B" : "transparent",
-                            }}/>
+                            <span key={i} style={{
+                                width: `${w}px`, backgroundColor: i % 2 === 0 ? "#14284B" : "transparent",
+                            }} />
                         ))}
                     </div>
 

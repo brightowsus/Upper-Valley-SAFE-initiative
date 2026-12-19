@@ -7,7 +7,7 @@ import {
   pastEvents,
   getPastEventBySlug,
   getYouTubeId,
-} from "../components/Eventsworshops/data/PastEventData";
+} from "../components/eventsworkshops/data/PastEventData";
 
 // Route: /past-events/:slug
 function PastEventPage() {
