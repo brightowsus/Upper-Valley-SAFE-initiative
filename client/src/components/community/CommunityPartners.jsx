@@ -20,7 +20,7 @@ const CommunityPartners = () => {
         <div className="mb-6 flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-[540px]">
             <h2 className="mb-3 text-2xl font-bold leading-tight text-[#111827] sm:text-[26px]">
-              Community partners
+              Community Partners
             </h2>
 
             <p className="text-[14px] leading-[1.65] text-[#203d63]">
@@ -34,10 +34,10 @@ const CommunityPartners = () => {
           </div>
 
           <a
-            href="mailto:info@uppervalleysafe.org?subject=Community%20Partnership"
+            href="/contact"
             className="inline-flex shrink-0 items-center justify-center rounded-[4px] border border-[#111827] px-5 py-2.5 text-[12px] font-semibold text-[#111827] transition hover:bg-[#17345f] hover:text-white"
           >
-            Become a partner
+            Become A Partner
           </a>
         </div>
 

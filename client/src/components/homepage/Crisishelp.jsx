@@ -1,5 +1,6 @@
 const linkClass = "font-bold text-white underline underline-offset-2 transition hover:text-[#EE4024]";
 
+// The bottom crisis help section with all phone numbers and websites
 function CrisisHelp() {
   return (
     <section className="bg-[#111] text-white">

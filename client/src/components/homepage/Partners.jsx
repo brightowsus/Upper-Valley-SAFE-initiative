@@ -5,7 +5,7 @@ import icacimg from "../../assets/images/ICAC.webp";
 import rexburgpdimg from "../../assets/images/rexburg-police.webp";
 import madisonsherriffimg from "../../assets/images/madison-sheriff.webp";
 
-
+// All the partners with UVSI
 const partners = [
   {
     name: "ICAC Task Force",

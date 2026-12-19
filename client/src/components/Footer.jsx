@@ -142,7 +142,7 @@ function Footer() {
           </p>
 
 
-          {/* REMEMBER TO ADD ACTUAL LINKS OR REMOVE ALL TOGETHER
+          {/* FOR LATER: REMEMBER TO ADD ACTUAL LINKS OR REMOVE ALL TOGETHER
           <p className="flex items-center gap-3">
             <a href="#" className="transition hover:text-white">
               Privacy policy

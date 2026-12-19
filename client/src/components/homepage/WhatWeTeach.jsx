@@ -3,7 +3,7 @@ import safetylogo from "../../assets/images/safetyhero-logo.webp"
 
 
 // If you want to add more topics do the same format in the const topics
-// ALSO IF YOU ADD MORE TOPICS CHANGE xl:grid-cols-2 to how many you want in a column
+// ALSO IF YOU ADD MORE TOPICS CHANGE md:grid-cols-2 (it's in line 44) to how many you want in a column
 
 const topics = [
     {
@@ -41,6 +41,8 @@ function WhatWeTeach() {
                     </div>
 
                 </div>
+
+                {/* Section to change the grid-cols-2 to how many columns you want*/}
                 <div className="mt-12 grid gap-8 md:grid-cols-2">
                     {topics.map(({ title, text, images }) => (
                         <article

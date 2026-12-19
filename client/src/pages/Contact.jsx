@@ -28,7 +28,7 @@ const quickLinks = [
     title: "Volunteers and interns",
     description: "Roles, training and the semester internship.",
     linkText: "Ways to serve",
-    href: "#contact-form",
+    href: "/contact",
   },
 ];
 
@@ -108,7 +108,7 @@ const Contact = () => {
 
               <p className="mt-3 max-w-[850px] text-sm leading-6 text-[#203d63]">
                 Questions, partnerships, or a workshop for your school, church
-                or group? We'd love to hear from you. Reply within 48 hours .
+                or group? We'd love to hear from you. Reply within 48 hours.
               </p>
             </div>
 
@@ -145,7 +145,7 @@ const Contact = () => {
                 className="rounded-md border border-[#dce1e7] p-5 sm:p-6"
               >
                 <h2 className="mb-5 text-3xl font-bold text-[#111827]">
-                  Send us a message
+                  Send Us a Message
                 </h2>
 
                 <form onSubmit={handleSubmit} className="space-y-4">
@@ -307,7 +307,7 @@ const Contact = () => {
         <section className="bg-[#f1f3f5] px-5 py-12 sm:px-8 sm:py-16">
           <div className="mx-auto max-w-[1074px]">
             <h2 className="mb-6 text-2xl font-bold text-[#111827] sm:text-3xl">
-              Find the right answer faster
+              Find The Right Answer Faster
             </h2>
 
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">

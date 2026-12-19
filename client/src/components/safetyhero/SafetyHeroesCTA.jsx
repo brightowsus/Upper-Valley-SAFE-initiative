@@ -1,3 +1,5 @@
+// The last section of the page that tells them to bring it to their school
+
 function SafetyHeroesCTA() {
   return (
     <section className="bg-[#F2F3F5]">

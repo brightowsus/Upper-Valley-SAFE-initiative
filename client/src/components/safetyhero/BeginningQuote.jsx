@@ -1,4 +1,4 @@
-
+// This is the quote after the hero of the safety heroes course
 function BeginningQuote() {
   return (
     <section className="overflow-hidden bg-[#F2F3F5]">

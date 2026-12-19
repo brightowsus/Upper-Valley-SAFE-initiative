@@ -34,11 +34,11 @@ const ContactFAQ = () => {
         <div>
 
           <h2 className="mb-4 max-w-[300px] text-3xl font-bold leading-tight text-[#111827] sm:text-4xl">
-            Frequently asked questions
+            Frequently Asked Questions
           </h2>
 
           <p className="text-base text-[#203d63]">
-            Before you write.
+            Before You Write.
           </p>
         </div>
 

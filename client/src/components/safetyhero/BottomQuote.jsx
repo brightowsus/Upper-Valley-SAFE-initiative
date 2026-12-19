@@ -1,3 +1,5 @@
+// This is the bottom quotes. The second to last section
+
 function BottomQuote() {
   return (
     <section className="bg-[#09234A]">

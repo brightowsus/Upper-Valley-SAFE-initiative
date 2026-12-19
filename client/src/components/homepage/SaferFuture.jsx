@@ -17,6 +17,8 @@ const values = [
   },
 ];
  
+
+// These are the value section on the homepage
 function SaferFuture() {
   return (
     <section className="bg-white">

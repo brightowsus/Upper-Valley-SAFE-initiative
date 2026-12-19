@@ -3,14 +3,16 @@ import parentNightStock from "../../assets/images/parent-night-stock.webp";
 
 const steps = [
     {
-        title: "Learn about Safety Heroes", 
-        text: "What the lessons cover and why."},
+        title: "Learn about Safety Heroes",
+        text: "What the lessons cover and why."
+    },
     {
-        title: "Meet the Facilitators", 
-        text: "The UVSI team who will be working with your students."},
+        title: "Meet the Facilitators",
+        text: "The UVSI team who will be working with your students."
+    },
     {
-        title: "Get Practical Tip For Home", 
-        text:"Resources for safer habits, technology practices and environments at home."
+        title: "Get Practical Tip For Home",
+        text: "Resources for safer habits, technology practices and environments at home."
     },
     {
         title: "Ask Your Questions",
@@ -29,6 +31,8 @@ const topics = [
     "Home and Relationship Safety"
 ];
 
+
+// This function talks about the parents night on the event and workshop page.
 function ParentNight() {
     return (
         <section className="bg-white">
@@ -39,12 +43,13 @@ function ParentNight() {
                         What Happens At a Parent Information Night
                     </h2>
                     <p className="mt-4 max-w-xl text-lg leading-8 text-gray-600">
-                        When Safety Heroes comes to a school, we host a Parent Information Night so Families can 
+                        When Safety Heroes comes to a school, we host a Parent Information Night so Families can
                         see exactly what their kids will learn. We strongly encourage parents to attend.
                     </p>
 
+                    {/* Grabs all the steps and but them in a list*/}
                     <ul className="mt-8 space-y-6 ">
-                        {steps.map(({title, text}) =>
+                        {steps.map(({ title, text }) =>
                         (
                             <li key={title} className="border-l-4 border-[#EE4024] pl-5">
                                 <h3 className="font-bold text-gray-900">
@@ -59,8 +64,8 @@ function ParentNight() {
                 </div>
 
                 <div>
-                    <div role = "img" aria-label="A facilitator speaking with parents"
-                    className=" flex aspect-[16/10] w-full items-center justify-center rounded-2xl
+                    <div role="img" aria-label="A facilitator speaking with parents"
+                        className=" flex aspect-[16/10] w-full items-center justify-center rounded-2xl
                     bg-gradient-to-br from-[#09234A]/10 to-[#09234A/[0.03] ring-1 ring-gray-200">
                         <img
                             src={parentNightStock}
@@ -72,10 +77,12 @@ function ParentNight() {
                     <h3 className="mt-8 font-bold text-gray-900">
                         Topics We Cover
                     </h3>
+
+                    {/* takes the topics and put them in a cluster below the photo*/}
                     <ul className="mt-4 flex flex-wrap gap-2.5">
                         {topics.map((t) => (
                             <li key={t}
-                            className="rounded-full border border-gray-300 bg-white px-4 py-1.5
+                                className="rounded-full border border-gray-300 bg-white px-4 py-1.5
                             text-sm text-gray-700">
                                 {t}
                             </li>

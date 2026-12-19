@@ -35,20 +35,23 @@ const DonateHero = () => {
         />
       </div>
 
-      {/* Impact Statistics */}
-      <div className="space-y-2 text-sm text-[#203d63]">
-        <p className="border-l-2 border-[#17345f] pl-3">
-          [#] families reached at workshops
-        </p>
+{/*
+  Impact Statistics
 
-        <p className="border-l-2 border-[#17345f] pl-3">
-          [#] kids taught through Safety Heroes
-        </p>
+  <div className="space-y-2 text-sm text-[#203d63]">
+    <p className="border-l-2 border-[#17345f] pl-3">
+      [#] families reached at workshops
+    </p>
 
-        <p className="border-l-2 border-[#17345f] pl-3">
-          [#] schools and groups served
-        </p>
-      </div>
+    <p className="border-l-2 border-[#17345f] pl-3">
+      [#] kids taught through Safety Heroes
+    </p>
+
+    <p className="border-l-2 border-[#17345f] pl-3">
+      [#] schools and groups served
+    </p>
+  </div>
+*/}
     </section>
   );
 };

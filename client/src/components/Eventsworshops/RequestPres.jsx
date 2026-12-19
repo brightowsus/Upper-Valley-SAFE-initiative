@@ -1,5 +1,5 @@
 
-
+// Types of presentations
 const options = [
     {
         title: "Family Workshop",
@@ -50,7 +50,6 @@ function RequestPres(){
                 ))}
                 </div>
                 
-                {/* REMEMBER TO ADD ACTUAL LINK*/}
                 <a
                 href="/contact"
                 className="mt-8 inline-block rounded-lg bg-[#09234A] px-6 py-3 
