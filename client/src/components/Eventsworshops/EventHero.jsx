@@ -1,4 +1,4 @@
-import keepkidssafe from "../../assets/images/safety-phone.webp";
+import meemaw from "../../assets/images/craftnight.webp";
 
 function EventHero() {
     return(
@@ -38,7 +38,7 @@ function EventHero() {
                     shadow-lg transition hover:border-[#09234A]">
                         {/* needs to put a real photo later*/}
 
-                        <img src={keepkidssafe} alt="Keep Kids Safe" className="aspect-[4/3] w-full object-cover"/>
+                        <img src={meemaw} alt="Meemaw" className="aspect-[4/3] w-full object-cover"/>
                         <div className="flex gap-5 p-6">
                             <div className="flex h=16 w-16 shrink-0 flex-col items-center justify-center rounded-lg
                             border-2 border-[#09234A] text[#09234A]" aria-hidden="true">

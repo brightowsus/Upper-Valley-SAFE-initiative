@@ -25,13 +25,23 @@ function PastEvents() {
               >
                 {/* Photo from PastEventData.js, or the icon when there isn't one */}
                 {image ? (
-                  <img
-                    src={image}
-                    alt={imageAlt ?? ""}
-                    className="h-44 w-full object-cover object-top"
-                  />
+                  <div className="relative h-90 w-full overflow-hidden bg-gray-100">
+                    {/* Blurred copy fills any empty space at the sides */}
+                    <img
+                      src={image}
+                      alt=""
+                      aria-hidden="true"
+                      className="absolute inset-0 h-full w-full scale-110 object-cover opacity-60 blur-xl"
+                    />
+                    {/* The real photo, shown in full */}
+                    <img
+                      src={image}
+                      alt={imageAlt ?? ""}
+                      className="relative h-full w-full object-contain"
+                    />
+                  </div>
                 ) : (
-                  <div className="flex h-44 items-center justify-center bg-gradient-to-br from-[#09234A]/[0.03]">
+                  <div className="flex h-56 w-full items-center justify-center bg-gradient-to-br from-[#09234A]/[0.03]">
                     <Icon
                       className="text-5xl text-[#09234A] transition-colors duration-200 group-hover:text-[#EE4024]"
                       aria-hidden="true"
