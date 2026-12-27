@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 
 const DonationForm = () => {
@@ -9,7 +10,9 @@ const DonationForm = () => {
 
   const amounts = [10, 20, 30];
 
-  const selectedAmount = customAmount.trim() ? Number(customAmount) : amount;
+  const selectedAmount = customAmount.trim()
+    ? Number(customAmount)
+    : amount;
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -19,9 +22,19 @@ const DonationForm = () => {
     if (
       !Number.isFinite(donationAmount) ||
       donationAmount < 0.5 ||
-      donationAmount > 100000
+      donationAmount > 100000 ||
+      Math.round(donationAmount * 100) !== donationAmount * 100
     ) {
-      setError("Please enter an amount between $0.50 and $100,000.");
+      setError(
+        "Please enter a valid amount between $0.50 and $100,000 with no more than 2 decimal places."
+      );
+      return;
+    }
+
+    const apiUrl = import.meta.env.VITE_API_URL;
+
+    if (!apiUrl) {
+      setError("Donation service is not configured. Please try again later.");
       return;
     }
 
@@ -30,7 +43,7 @@ const DonationForm = () => {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/donations/checkout",
+        `${apiUrl.replace(/\/$/, "")}/api/donations/checkout`,
         {
           method: "POST",
           headers: {
@@ -40,13 +53,15 @@ const DonationForm = () => {
             amount: donationAmount,
             frequency,
           }),
-        },
+        }
       );
 
       const data = await response.json();
 
       if (!response.ok) {
-        throw new Error(data.error || "Unable to start checkout.");
+        throw new Error(
+          data.error || "Unable to start checkout."
+        );
       }
 
       if (!data.url) {
@@ -55,7 +70,9 @@ const DonationForm = () => {
 
       window.location.href = data.url;
     } catch (err) {
-      setError(err.message || "Something went wrong. Please try again.");
+      setError(
+        err.message || "Something went wrong. Please try again."
+      );
       setLoading(false);
     }
   };
