@@ -15,12 +15,7 @@ const givingOptions = [
   {
     title: "Sponsor a workshop",
     description:
-      "[Confirm whether workshop sponsorships are offered.]",
-  },
-  {
-    title: "In-kind gifts",
-    description:
-      "[Confirm needs, such as printing or venue space.]",
+      "Businesses and organizations in eastern Idaho may choose to sponsor an upcoming workshop. Reach out to learn more and discuss details.",
   },
   {
     title: "Come to a fundraiser",
@@ -28,11 +23,6 @@ const givingOptions = [
       "Our first “Meemaw” Movie and Craft Night is Tuesday, October 20 at FatCats Rexburg. Tickets are $20.",
     link: "See event details",
     href: "#fundraiser",
-  },
-  {
-    title: "Mail a check",
-    description:
-      "Upper Valley SAFE Initiative, [mailing address], Rexburg, ID 83440",
   },
 ];
 
