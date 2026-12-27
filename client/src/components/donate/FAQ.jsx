@@ -4,7 +4,7 @@ const faqs = [
     question: "Is my donation tax-deductible?",
     answer: (
       <>
-        [Confirm tax-deductible status.] Our EIN is 42-1825220.
+        Our EIN is 42-1825220.
       </>
     ),
   },
@@ -16,12 +16,12 @@ const faqs = [
   {
     question: "Can I change or cancel a monthly gift?",
     answer:
-      "[Confirm how donors manage recurring gifts with your payment processor.]",
+      "Yes",
   },
   {
     question: "Is my payment information secure?",
     answer:
-      "Payments are processed by [payment processor]. [Confirm processor details.]",
+      "Yes, Payments are processed by stripe.",
   },
   {
     question: "Can I give my time instead?",
