@@ -17,7 +17,7 @@ import {
   googleCalendarUrl,
   isPast,
   toDate,
-} from "../components/Eventsworshops/data/EventPageData";
+} from "../components/eventsworkshops/data/EventPageData";
 
 function EventPage() {
   const { slug } = useParams();

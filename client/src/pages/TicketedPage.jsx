@@ -8,7 +8,7 @@ import {
   getEventBySlug,
   formatDateLong,
   toDate,
-} from "../components/Eventsworshops/data/EventPageData";
+} from "../components/eventsworkshops/data/EventPageData";
 import Ticket from "../components/ticketpage/ticket";
 
 // Google Apps Script web app for ticketed events (Tickets.gs), set in client/.env

@@ -1,12 +1,12 @@
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import EventHero from "../components/Eventsworshops/EventHero";
-import UpComingEvents from "../components/Eventsworshops/UpComing";
-import ParentNight from "../components/Eventsworshops/ParentNight";
-import Calendar from "../components/Eventsworshops/Calendar";
-import AwarenessMonth from "../components/Eventsworshops/AwarenessMonth";
-import RequestPres from "../components/Eventsworshops/RequestPres";
-import PastEvents from "../components/Eventsworshops/PastEvents";
+import EventHero from "../components/eventsworkshops/EventHero";
+import UpComingEvents from "../components/eventsworkshops/UpComing";
+import ParentNight from "../components/eventsworkshops/ParentNight";
+import Calendar from "../components/eventsworkshops/Calendar";
+import AwarenessMonth from "../components/eventsworkshops/AwarenessMonth";
+import RequestPres from "../components/eventsworkshops/RequestPres";
+import PastEvents from "../components/eventsworkshops/PastEvents";
 import { Helmet } from "react-helmet-async";
 
 function EventsAndWorkshops() {

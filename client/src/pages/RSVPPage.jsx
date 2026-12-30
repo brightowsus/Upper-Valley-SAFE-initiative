@@ -7,7 +7,7 @@ import { useParams } from "react-router-dom";
 import {
   getEventBySlug,
   formatDateLong,
-} from "../components/Eventsworshops/data/EventPageData";
+} from "../components/eventsworkshops/data/EventPageData";
 
 const RSVP_URL = import.meta.env.VITE_RSVP_URL;
 
