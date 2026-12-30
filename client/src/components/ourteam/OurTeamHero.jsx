@@ -2,8 +2,8 @@ import kristinImage from "../../assets/images/kristin.webp";
 import DeanImage from "../../assets/images/dean.webp";
 import joshImage from "../../assets/images/josh.webp";
 import scottImage from "../../assets/images/scott.webp";
-import LyndaImage from "../../assets/images/lynda.webp";
-import AveryImage from "../../assets/images/avery.webp";
+import LyndaImage from "../../assets/images/Lynda.webp";
+import AveryImage from "../../assets/images/Avery.webp";
 
 const OurTeam = () => {
   const teamMembers = [
