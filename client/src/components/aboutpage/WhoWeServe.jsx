@@ -12,7 +12,7 @@ const WhoWeServe = () => {
       description:
         "Age-appropriate lessons through Safety Heroes.",
       linkText: "Safety Heroes",
-      link: "#safety-heroes",
+      link: "/safety-heroes",
     },
     {
       title: "Families",
@@ -20,7 +20,7 @@ const WhoWeServe = () => {
       description:
         "Free workshops and guides for parents and caregivers.",
       linkText: "Family workshops",
-      link: "#family-workshops",
+      link: "/events",
     },
     {
       title: "Educators",
@@ -28,7 +28,7 @@ const WhoWeServe = () => {
       description:
         "School partnerships, Safety Heroes lessons and Parent Information Nights.",
       linkText: "For schools",
-      link: "#schools",
+      link: "/safety-heroes",
     },
     {
       title: "Communities",
@@ -36,7 +36,7 @@ const WhoWeServe = () => {
       description:
         "Outreach and partnerships across the Upper Valley.",
       linkText: "Partner with us",
-      link: "#partnerships",
+      link: "/contact",
     },
   ];
 

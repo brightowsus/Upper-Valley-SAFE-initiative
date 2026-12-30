@@ -1,5 +1,6 @@
 const linkClass = "font-bold text-white underline underline-offset-2 transition hover:text-[#EE4024]";
 
+// The bottom crisis help section with all phone numbers and websites
 function CrisisHelp() {
   return (
     <section className="bg-[#111] text-white">
@@ -66,14 +67,7 @@ function CrisisHelp() {
             </p>
           </div>
         </div>
- 
-        {/* REMEMBER TO ADD LINK LATER*/}
-        <a
-          href="#"
-          className="mt-8 inline-block font-bold text-white underline underline-offset-4 transition hover:text-[#EE4024]"
-        >
-          See all local and national help
-        </a>
+
       </div>
     </section>
   );

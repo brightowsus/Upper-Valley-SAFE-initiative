@@ -20,7 +20,7 @@
 //   description: ["Paragraph one.", "Paragraph two."],
 //   expect: ["Bullet", "bullet"], //"What do expect"
 //   whoFor: ["Bullet", "Bullet"], // who is it for
-//   cta: {label: "RSVP", href: "https://...."},
+//   cta: {label: "RSVP", href: "events/event-slug/rsvp"}, // Call to action button
 //   image: null, // This is for an image or photo
 // },
 
@@ -74,7 +74,7 @@ const rawPages = [
       "Ladies of all ages who want a fun night out",
       "Anyone who wants to support our work in the community",
     ],
-    cta: { label: "Buy tickets", href: "#" },
+    cta: { label: "TICKETED", href: "/events/meemaw-movie-craft-night/ticketed" },
     image: null,
   },
   {

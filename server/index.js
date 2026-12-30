@@ -8,6 +8,10 @@ dotenv.config();
 
 const app = express();
 
+if (!process.env.STRIPE_SECRET_KEY) {
+  throw new Error("STRIPE_SECRET_KEY is missing from environment variables.");
+}
+
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
 
 app.use(

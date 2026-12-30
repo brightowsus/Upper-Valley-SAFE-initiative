@@ -73,7 +73,7 @@ const OurTeam = () => {
         </nav>
 
         {/* Section heading */}
-        <div className="mb-7 max-w-[600px]">
+        <div className="mb-7 max-w-[1000px]">
           <h2 className="mb-3 text-[26px] font-bold leading-tight tracking-tight text-[#111827] sm:text-[32px]">
             Our team
           </h2>

@@ -1,3 +1,6 @@
+// This takes the data of the EventPageData.js and puts it into a calendar on the
+// workshop page. 
+
 import {useState} from "react";
 import { eventPages as events, toDate } from "./data/EventPageData.js";
 

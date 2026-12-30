@@ -1,10 +1,7 @@
 import { FaCheckCircle} from "react-icons/fa";
 
 import featuredprogramimage from "../../assets/images/safety-hero-homepage.webp";
- 
-// If we want a real photo, import it at the top,
-// then replace the placeholder <div> where it says "Image placeholder here":
-// <img src={image_name} alt="..." className="aspect-[4/3] w-full rounded-2xl object-cover shadow-lg" />
+
  
 const lessons = [
   "Recognize safe, trusted adults and how trust is built",
@@ -13,6 +10,7 @@ const lessons = [
   "Protect personal information online",
 ];
  
+// Talks about the safety heroes course for children.
 function FeaturedProgram() {
   return (
     <section className="bg-[#F2F3F5]">
@@ -53,15 +51,14 @@ function FeaturedProgram() {
  
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
 
-            {/* Remember to add links in later */}
             <a
-              href="#"
+              href="/safety-heroes"
               className="rounded-lg bg-[#09234A] px-6 py-3.5 text-center font-semibold text-white shadow-sm transition hover:bg-[#0d3169]"
             >
               See how Safety Heroes works
             </a>
             <a
-              href="#"
+              href="/contact"
               className="rounded-lg border-2 border-[#09234A] px-6 py-3.5 text-center font-semibold text-[#09234A] transition hover:bg-[#09234A]/5"
             >
               Bring it to your school

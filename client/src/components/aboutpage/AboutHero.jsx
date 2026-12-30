@@ -2,9 +2,9 @@ import heroImage from "../../assets/images/abouthero_image.avif";
 
 const AboutHero = ({
   homeHref = "/",
-  teamHref = "#team",
-  workshopHref = "#workshops",
-  
+  teamHref = "/our-team",
+  workshopHref = "/contact",
+
 }) => {
   return (
     <section className="w-full bg-white px-5 py-10 text-gray-900 sm:px-8 lg:py-14">
@@ -21,7 +21,7 @@ const AboutHero = ({
             Home
           </a>
           <span>/</span>
-          <span aria-current="page">About us</span>
+          <span aria-current="page">About Us</span>
         </nav>
 
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.12fr_1fr] lg:gap-[54px]">
@@ -29,7 +29,7 @@ const AboutHero = ({
           <div className="min-w-0">
 
             <h1 className="mb-6 text-[36px] font-extrabold leading-[1.08] tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
-              A Rexburg nonprofit working to prevent child exploitation across the
+              A Rexburg Nonprofit Working to Prevent Child Exploitation Across the
               Upper Valley
             </h1>
 
@@ -45,14 +45,14 @@ const AboutHero = ({
                 href={teamHref}
                 className="inline-flex min-h-[46px] items-center justify-center rounded-md border-2 border-[#17345f] bg-[#17345f] px-5 py-3 text-center text-sm font-bold text-white transition duration-200 hover:-translate-y-0.5 hover:border-[#254b7d] hover:bg-[#254b7d]"
               >
-                Meet our team
+                Meet Our Team
               </a>
 
               <a
                 href={workshopHref}
                 className="inline-flex min-h-[46px] items-center justify-center rounded-md border-2 border-gray-900 bg-white px-5 py-3 text-center text-sm font-bold text-gray-900 transition duration-200 hover:-translate-y-0.5 hover:bg-gray-100"
               >
-                Bring a workshop to your group
+                Bring a Workshop to Your Group
               </a>
             </div>
           </div>
